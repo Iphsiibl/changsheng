@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfaf4">
+  <meta name="description" content="从有氧运动、地中海饮食、睡眠到 NMN、细胞重编程，逐条读懂延寿方法的科学依据、适用人群与风险。每条附可追溯的研究或指南。">
+  <title>长生志 · 长生方法图鉴</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="长生志 · 长生方法图鉴">
+  <meta property="og:description" content="长寿科学中文图鉴，逐条查阅研究结论、适用人群、风险和参考资料。">
+  <meta property="og:image" content="https://iphsiibl.github.io/changsheng/assets/mountains.webp">
+  <meta property="og:url" content="https://iphsiibl.github.io/changsheng/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/mountains.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#catalog">跳到图鉴</a>
+<header class="mast">
+  <div class="wrap topbar">
+    <a class="brand" href="#home" aria-label="长生志首页"><img src="assets/logo.svg" width="42" height="42" alt="">长生志</a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#home">方法图鉴</a><a href="#guide">证据指南</a><a href="#sources">参考文献</a><a href="#about">关于本站</a>
+    </nav>
+    <a class="savedLink" href="#saved"><i data-icon="bookmark"></i>我的收藏<span id="savedN"></span></a>
+    <button id="menu" class="iconBtn" aria-label="导航菜单" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+  </div>
+</header>
+<main id="landing">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap heroInner">
+      <div class="titleLine"><h1 id="headline">长生方法图鉴</h1><span class="seal">循证</span></div>
+      <p>从日常习惯到前沿科技，<br>读懂 <b id="total"></b> 种延寿方法的科学证据。</p>
+      <form id="searchForm" role="search">
+        <i data-icon="search"></i>
+        <input id="search" name="q" type="search" aria-label="搜索方法、成分或关键词" placeholder="搜索方法、成分或关键词…" autocomplete="off">
+        <button type="button" id="clear" hidden aria-label="清空搜索"><i data-icon="close"></i></button>
+        <button class="go">搜索</button>
+      </form>
+      <div class="hot"><span>热门搜索</span><button>间歇性禁食</button><button>NMN</button><button>睡眠</button><button>雷帕霉素</button></div>
+    </div>
+  </section>
+  <section class="wrap library" id="catalog" aria-label="图鉴内容" tabindex="-1">
+    <div class="filters">
+      <div id="cats" role="group" aria-label="方法分类"></div>
+      <div class="tools">
+        <label class="selectBox"><i data-icon="filter"></i><span id="selectedLevel">证据等级</span><i data-icon="down"></i>
+          <select id="level" aria-label="按证据等级筛选"><option value="">全部证据等级</option></select>
+        </label>
+        <div class="views" role="group" aria-label="浏览方式">
+          <button class="iconBtn" data-view="cards" title="卡片视图" aria-label="卡片视图"><i data-icon="grid"></i></button>
+          <button class="iconBtn" data-view="list" title="列表视图" aria-label="列表视图"><i data-icon="list"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="statusLine" id="matchLine" hidden><span role="status" id="match"></span><button data-reset>清空筛选</button></div>
+    <div id="results"></div>
+    <div id="pager"></div>
+  </section>
+</main>
+<main id="extra" class="wrap" hidden></main>
+<footer><div class="wrap">
+  <span>长生志 <span class="sep">·</span> 科普资料仅供参考，不能替代医生的诊断和治疗。</span>
+  <a href="#guide">证据指南</a><a href="#sources">参考文献</a>
+  <button id="toTop">回到顶部 <i data-icon="up"></i></button>
+</div></footer>
+<dialog id="detail" aria-labelledby="methodTitle"></dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>图鉴需要启用 JavaScript。也可以在 <a href="https://github.com/Iphsiibl/changsheng/tree/main/data">GitHub</a> 阅读原始资料。</noscript>
+</body>
+</html>

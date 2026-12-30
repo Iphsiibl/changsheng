@@ -1,0 +1,174 @@
+[
+  {
+    "id": "hand-hygiene",
+    "title": "用肥皂和流动水洗手",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "饭前、如厕后或擤鼻涕后洗净双手，能减少病原体从手传到食物、口鼻和家人的机会。",
+    "evidence": "世界卫生组织和联合国儿童基金会发布的社区手卫生指南指出，改善手卫生可使腹泻发生率降低约30%，急性呼吸道感染发生率降低约17%。这些数字是人群研究的估计值，家中能获益多少，取决于是否在关键时候把手洗净。",
+    "advice": "用肥皂或洗手液揉搓双手至少20秒，别漏掉手背、指缝、拇指和指尖。用流动水冲净，再用清洁的毛巾或纸巾擦干。",
+    "keywords": "洗手 手卫生 腹泻 呼吸道感染 hand hygiene",
+    "refs": [
+      [
+        "世界卫生组织与联合国儿童基金会 · 社区手卫生指南介绍",
+        "https://www.who.int/news/item/15-10-2025-new-guidelines-on-community-hand-hygiene-to-help-governments-reduce-the-spread-of-infectious-diseases"
+      ],
+      [
+        "中国疾控中心 · 科学洗手的要点",
+        "https://wjw.fj.gov.cn/ztzl/jkjy/wsrxc/202610/t20261016_7226408.htm"
+      ]
+    ]
+  },
+  {
+    "id": "safe-drinking-water",
+    "title": "保障家庭饮水安全",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "饮水受污染时，先看当地供水通知。煮沸能杀灭许多病原体，却无法去除铅等有害化学物质。",
+    "evidence": "世界卫生组织指出，受粪便污染的水可能传播腹泻、霍乱和伤寒。地下水中的砷、供水设施释放的铅也会危害健康。美国疾控中心根据污染类型区分煮沸后饮用、禁止饮用和禁止使用三种警示，处理方法各不相同。",
+    "advice": "储水容器要清洁并加盖。遇到禁止饮用通知，用安全的替代水源饮用、做饭和刷牙。若通知要求禁止使用，洗漱等也要遵照限制。",
+    "keywords": "饮水安全 自来水 水污染 煮沸 铅 砷 drinking water",
+    "refs": [
+      [
+        "世界卫生组织 · 饮用水与健康",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/drinking-water"
+      ],
+      [
+        "美国疾控中心 · 如何看懂饮用水安全警示",
+        "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html/"
+      ]
+    ]
+  },
+  {
+    "id": "food-safety",
+    "title": "预防食源性疾病",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "洗过的蔬菜若放回切过生肉的砧板，仍可能沾上病菌。生熟分开、彻底做熟和及时冷藏都重要。",
+    "evidence": "世界卫生组织的食品安全指南指出，生肉、家禽和海鲜的汁水会把病原体带到刀具、砧板和其他食物上。彻底加热能杀灭多数危险微生物，但食物在烹调后仍可能再次受污染，在室温下放太久也会增加风险。",
+    "advice": "生肉和即食食品分开存放，刀具、砧板分开用。肉、蛋和海鲜彻底做熟。吃不完的熟食及时冷藏，再次食用前充分加热。",
+    "keywords": "食品安全 食物中毒 食源性疾病 厨房卫生 生熟分开 冷藏 food safety",
+    "refs": [
+      [
+        "世界卫生组织 · 食品安全五大要点",
+        "https://cdn.who.int/media/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-ch.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "sun-protection",
+    "title": "防晒与皮肤癌预防",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "过量紫外线会增加皮肤癌风险。查看紫外线指数，达到3时就应安排遮阳和防晒。",
+    "evidence": "世界卫生组织指出，工作和休闲时过度暴露于紫外线都与皮肤癌有关。紫外线指数越高，皮肤就越容易在短时间内受伤。防晒霜实际能提供的保护还受到涂抹量、出汗和游泳等影响，不能靠它无限延长日晒时间。",
+    "advice": "户外活动尽量避开日照最强的时段，找阴凉处、穿遮阳衣、戴宽檐帽。裸露皮肤足量涂抹SPF30以上的广谱防晒霜，游泳或大量流汗后补涂。",
+    "keywords": "日晒 防晒 紫外线 晒伤 皮肤癌 UV SPF sunscreen",
+    "refs": [
+      [
+        "世界卫生组织 · 如何预防皮肤癌",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer"
+      ]
+    ]
+  },
+  {
+    "id": "heat-safety",
+    "title": "预防中暑与热射病",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "高温天把体力活动挪到凉快时段。有人受热后神志不清或抽搐，应立即呼叫急救并开始降温。",
+    "evidence": "世界卫生组织提醒，独居老人和有心、肺、肾疾病的人需要特别关注。国家卫生健康委指出，热射病属于重症中暑，可损害大脑等多个器官。高温环境或剧烈运动后出现异常嗜睡、言语混乱或昏迷，可能危及生命。",
+    "advice": "热天定时休息、避暑，按身体情况补水。疑似热射病时立即拨打120，尽快移到阴凉处并用凉水降温。意识不清时切勿喂水。",
+    "keywords": "高温 热浪 中暑 热射病 防暑 降温 heatstroke",
+    "refs": [
+      [
+        "世界卫生组织 · 热浪中如何保持凉爽",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool"
+      ],
+      [
+        "国家卫生健康委 · 识别与应对热射病",
+        "https://wjw.fj.gov.cn/jggk/csxx/wsyjbgs/wsyj/202208/t20220803_5967534.htm"
+      ]
+    ]
+  },
+  {
+    "id": "drowning-prevention",
+    "title": "预防溺水",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "孩子在浴盆、泳池或河边时，指定一名成人专心看护。坐船时，大人和孩子都应穿好救生衣。",
+    "evidence": "世界卫生组织建议用护栏、井盖等设施阻止幼儿独自接近水域，并结合看护和适龄的水上安全教育。中国政府网的儿童防溺水提示也强调，意外可能在很短时间内发生，家中澡盆和存水容器同样有风险。",
+    "advice": "看护时放下手机，离开前把孩子交给另一名成人并确认对方接手。用完水及时清空浴盆、水桶。乘船前检查救生衣是否合身、扣带是否扣好。",
+    "keywords": "儿童安全 防溺水 游泳 救生衣 看护 水上安全 drowning",
+    "refs": [
+      [
+        "世界卫生组织 · 溺水及其预防",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/drowning"
+      ],
+      [
+        "中国政府网 · 预防儿童和青少年溺水",
+        "https://app.www.gov.cn/govdata/gov/201907/21/446351/article.html"
+      ]
+    ]
+  },
+  {
+    "id": "carbon-monoxide-safety",
+    "title": "预防一氧化碳中毒",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "一氧化碳无色无味，靠闻无法判断。别在室内烧炭取暖或烧烤，定期检查燃具和排烟管。",
+    "evidence": "燃料燃烧不充分会产生一氧化碳。燃气热水器排烟不畅、炭火和燃油发电机都可能造成危险。中毒初期可能出现头痛、头晕或恶心，睡着的人甚至来不及察觉。美国疾控中心建议在每个睡眠区域附近安装一氧化碳报警器。",
+    "advice": "定期检查报警器和电池。警报响起或怀疑中毒时，立即撤到室外空气新鲜处。有人疑似中毒立即拨打120，如需现场救援同时拨打119，别冒险返回。",
+    "keywords": "煤气中毒 燃气 热水器 烧炭 报警器 一氧化碳 CO carbon monoxide",
+    "refs": [
+      [
+        "美国疾控中心 · 预防一氧化碳中毒",
+        "https://www.cdc.gov/carbon-monoxide/about/"
+      ],
+      [
+        "临夏州政府 · 冬季取暖谨防一氧化碳中毒",
+        "https://www.linxia.gov.cn/lxz/zwgk/bmxxgkpt/lxzyjglj/fdzdgknr/yjjy/art/2026/art_3cbe522d5c4640eebb415ca2d05f03d7.html"
+      ]
+    ]
+  },
+  {
+    "id": "anaphylaxis-plan",
+    "title": "为严重过敏做好准备",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "曾发生严重过敏的人，应提前让家人知道诱因、危险信号和急救方案。喉咙肿胀或呼吸困难不能等。",
+    "evidence": "英国国家医疗服务体系指出，食物、药物或昆虫蜇伤都可能引起严重过敏反应。喉咙发紧、呼吸困难或突然晕厥可能在短时间内出现。医生可评估是否需要随身携带肾上腺素自动注射器，并指导本人和家人使用。",
+    "advice": "事先和医生制订应急方案。疑似严重过敏时，如有医生为本人开具的肾上腺素自动注射器，立即按指导使用，同时拨打120。症状缓解后仍需急诊评估。",
+    "keywords": "过敏性休克 过敏原 严重过敏 肾上腺素 食物过敏 anaphylaxis",
+    "refs": [
+      [
+        "英国国家医疗服务体系 · 严重过敏的识别与处理",
+        "https://www.nhs.uk/conditions/anaphylaxis/"
+      ],
+      [
+        "北京市政府 · 哪些情况要立即拨打120",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202607/t20260713_4759730.html"
+      ]
+    ]
+  },
+  {
+    "id": "cpr-aed-training",
+    "title": "学习心肺复苏和使用AED",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "心脏骤停后，身边的人及早施救能提高生存机会。平时参加急救实操培训，熟悉附近AED的位置。",
+    "evidence": "美国心脏协会指出，院外发生心脏骤停时，立即实施心肺复苏可使生存机会达到原来的两至三倍。自动体外除颤器（AED）能分析心律，判断是否需要电击。实际结果还受病因、施救时间及后续医疗条件影响。",
+    "advice": "确保现场安全。成人突然倒地、无反应且没有正常呼吸时，立即拨打120，按调度员指导开始心肺复苏，请旁人取来AED，按语音提示使用。",
+    "keywords": "心脏骤停 心搏骤停 心肺复苏 AED CPR 自动体外除颤器 急救培训",
+    "refs": [
+      [
+        "美国心脏协会 · 心脏骤停的急救",
+        "https://www.heart.org/en/health-topics/cardiac-arrest/emergency-treatment-of-cardiac-arrest"
+      ],
+      [
+        "黑龙江省政府 · 如何识别心搏骤停并施救",
+        "https://www.hlj.gov.cn/hlj/c116268/202601/c00_31906364.shtml"
+      ]
+    ]
+  }
+]

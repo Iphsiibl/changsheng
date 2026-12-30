@@ -1,0 +1,902 @@
+[
+  {
+    "id": "aerobic",
+    "title": "有氧运动",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "快走、骑车、游泳都能练心肺。即便平时很少运动，从每天走几分钟开始也有益。",
+    "evidence": "世界卫生组织汇总人体研究发现，常活动的成年人更少发生心血管疾病、2 型糖尿病和部分癌症，随访期间因各种原因死亡的风险也更低。达到指南推荐量有明显好处，没达到也有收获。",
+    "advice": "先试试午饭后快走 10 分钟，逐渐累积到每周 150～300 分钟中等强度活动。走得能说话、很难唱歌，就大致合适。",
+    "keywords": "跑步 慢跑 游泳 快走 单车 骑车 有氧运动 心肺功能 aerobic cardio",
+    "refs": [
+      [
+        "世界卫生组织 · 身体活动与健康",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity/"
+      ],
+      [
+        "世界卫生组织 · 各年龄段运动建议",
+        "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+      ],
+      [
+        "美国疾控中心 · 如何判断运动强度",
+        "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html"
+      ]
+    ]
+  },
+  {
+    "id": "strength",
+    "title": "力量训练",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "练腿、背、手臂可以从椅子起坐、弹力带划船开始。每周腾出两天，照顾全身肌肉。",
+    "evidence": "世界卫生组织建议成年人每周至少两天锻炼主要肌群。多项跟踪研究还发现，做力量训练的人因各种原因死亡的风险较低。不过，练得更久或举得更重能否带来额外长寿收益，尚无定论。",
+    "advice": "选一把稳固的椅子练习坐下再站起。能平稳完成后再增加难度。已有伤病或活动受限时，请康复专业人员协助调整。",
+    "keywords": "抗阻训练 肌肉 增肌 深蹲 哑铃 举铁 肌少症 resistance strength",
+    "refs": [
+      [
+        "世界卫生组织 · 各年龄段运动建议",
+        "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+      ],
+      [
+        "英国运动医学杂志 · 力量训练与慢性病和死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/35228201/"
+      ]
+    ]
+  },
+  {
+    "id": "sleep",
+    "title": "充足优质的睡眠",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "睡眠关系到心脏、代谢和记忆。即便时长够了，频繁夜醒、醒后仍累也值得关注。",
+    "evidence": "美国疾控中心汇总睡眠医学建议，18～60 岁成年人每天通常需要至少 7 小时睡眠，61～64 岁为 7～9 小时，65 岁及以上为 7～8 小时。充足睡眠有助于降低慢性病风险，个人需求仍有差异。",
+    "advice": "先给睡眠留出足够时间，卧室保持安静凉爽。若总睡不着或睡够仍困，记下入睡、醒来和白天打盹的时间，就诊时带给医生。",
+    "keywords": "睡眠 睡觉 熬夜 失眠 睡眠时长 睡眠质量 sleep",
+    "refs": [
+      [
+        "美国疾控中心 · 不同年龄的睡眠需求与睡眠质量",
+        "https://www.cdc.gov/sleep/about/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "steps",
+    "title": "日常步行",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "每天一定要走一万步吗？研究发现，从很少走路到多走一些就有差别，合适的步数因人而异。",
+    "evidence": "汇总 15 项研究、约 4.7 万名成年人的数据后，研究者发现步数越多，死亡风险越低，但关联逐渐趋缓。60 岁及以上人群约在每天 6000～8000 步趋缓，较年轻者约在 8000～10000 步。这些数字不能当成个人及格线。",
+    "advice": "先看自己平时走多少，再增加一小段能坚持的路程。选择买菜、遛狗或通勤中方便步行的路段，不必为了凑步数熬夜。",
+    "keywords": "步数 走路 散步 一万步 10000 6000 万步 步行 walking steps",
+    "refs": [
+      [
+        "柳叶刀公共卫生 · 每日步数与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/35247352/"
+      ]
+    ]
+  },
+  {
+    "id": "less-sitting",
+    "title": "减少久坐",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "每天已经运动，也值得留意坐了多久。把一部分坐着的时间换成走动，强度不必很大。",
+    "evidence": "世卫组织指出，久坐时间较长的成年人多种慢病和过早死亡风险较高。澳大利亚研究跟踪了约 20 万名 45 岁以上居民，估算用步行替代同样长的静坐时间与较低死亡风险有关。研究并未规定每隔多久必须起身。",
+    "advice": "给日常任务配一个起身的契机，比如接电话时走几步、看完一集剧去收拾房间。难以站立的人可按能力做坐姿活动。",
+    "keywords": "久坐 办公 站立工位 静坐 走动 sedentary sitting",
+    "refs": [
+      [
+        "世界卫生组织 · 身体活动与健康",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity/"
+      ],
+      [
+        "国际行为营养与身体活动杂志 · 久坐时间如何替换",
+        "https://pubmed.ncbi.nlm.nih.gov/26419654/"
+      ]
+    ]
+  },
+  {
+    "id": "tai-chi",
+    "title": "太极拳",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "对老年人来说，练太极有望改善平衡、减少跌倒。慢慢挪动重心，就是很实用的练习。",
+    "evidence": "一项汇总 24 项随机对照试验的研究发现，与对照组相比，练太极拳的老年人跌倒的相对风险平均低约 24%，部分平衡测试也有进步。这些结果能说明防跌倒的好处，不能据此推算多活几年。",
+    "advice": "初学时选平整、防滑的地方，先练小幅度转移重心。若曾经跌倒或站立不稳，请在专业人员指导下选择动作。",
+    "keywords": "太极 太极拳 防跌倒 平衡训练 中国传统运动 tai chi taiji",
+    "refs": [
+      [
+        "公共卫生前沿 · 太极拳与老年人跌倒风险",
+        "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1236050/full"
+      ]
+    ]
+  },
+  {
+    "id": "baduanjin",
+    "title": "八段锦",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "八段锦可能帮老年人练习重心转换和起身行走。关于实际能延长寿命的说法，证据还不够。",
+    "evidence": "研究者汇总 17 项随机试验，共有 1267 人参加。和对照组相比，练习八段锦的老年人在平衡量表、起立行走计时等测试中表现更好。研究者也指出需要更高质量的试验来核实这些结果。",
+    "advice": "可把它当作舒缓的日常活动。先学慢而稳的动作，避免强求下蹲幅度和单脚站立时间。平衡差时请人指导并留好支撑。",
+    "keywords": "八段锦 养生功 气功 导引术 健身气功 Baduanjin qigong",
+    "refs": [
+      [
+        "医学前沿 · 八段锦对老年人平衡能力的影响",
+        "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2022.995577/full"
+      ]
+    ]
+  },
+  {
+    "id": "yoga",
+    "title": "瑜伽",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "温和的瑜伽可能帮助放松、改善睡眠和平衡。动作越难、拉得越开，并不意味着越健康。",
+    "evidence": "美国国家补充与整合健康中心汇总了不同人群的瑜伽研究，部分结果提示压力、睡眠或平衡能力有所改善。由于课程内容、练习频率和参与者差别很大，难以确定最适合每个人的练法，更无法从中推算寿命。",
+    "advice": "第一次上课可从基础动作开始，向老师说明伤病和活动限制。出现疼痛就停下，不必勉强做倒立或大幅度拉伸。",
+    "keywords": "瑜伽 拉伸 放松 柔韧性 平衡 yoga",
+    "refs": [
+      [
+        "美国国家补充与整合健康中心 · 瑜伽的效果与安全性",
+        "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/"
+      ]
+    ]
+  },
+  {
+    "id": "short-bursts",
+    "title": "碎片化运动",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "快步爬一段楼梯也算运动。短暂用力的日常活动与较低死亡风险有关，强度要量力而行。",
+    "evidence": "一项研究用可穿戴设备记录日常活动，平均跟踪近 7 年。平时不特意锻炼的人中，生活里偶尔有一两分钟剧烈活动者死亡风险较低。能轻松完成这类活动的人可能本来就更健康，不能保证照做就有同等收益。",
+    "advice": "身体条件允许时，可以走快一小段或爬一层楼梯。平时很少活动的人从轻松步行开始，心肺疾病患者先问医生适合的强度。",
+    "keywords": "运动零食 爬楼梯 爬楼 间歇 微运动 碎片化 高强度 VILPA",
+    "refs": [
+      [
+        "自然医学 · 日常短时剧烈活动与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/36482104/"
+      ],
+      [
+        "世界卫生组织 · 身体活动与健康",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity/"
+      ]
+    ]
+  },
+  {
+    "id": "regular-sleep",
+    "title": "规律作息",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "除了睡够几小时，什么时候睡、什么时候醒也值得关注。作息规律的人在随访中死亡风险较低。",
+    "evidence": "英国一项研究用腕部设备记录了约 6.1 万人的睡眠和清醒时间，平均随访约 6 年。睡眠时间表比较稳定的人，死亡风险较低。这类研究仍难完全排除轮班、已有疾病和生活条件带来的影响。",
+    "advice": "先试着把每天起床的时间安排得接近些，周末也留足睡眠。需要轮班时，优先保护休息时段，别为了追求准点而少睡。",
+    "keywords": "睡眠 生物钟 昼夜节律 熬夜 夜班 早睡早起 circadian sleep regularity",
+    "refs": [
+      [
+        "Sleep · 睡眠规律性与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/37738616/"
+      ],
+      [
+        "美国疾控中心 · 不同年龄的睡眠需求与睡眠质量",
+        "https://www.cdc.gov/sleep/about/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "quit-smoking",
+    "title": "戒烟",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "无论吸了多少年烟，戒烟都能获益。心血管风险会逐渐下降，长期还可降低多种癌症风险。",
+    "evidence": "世卫组织总结长期研究发现，与继续吸烟的人相比，约 40 岁时戒烟者的预期寿命平均多约 9 年。即使已经出现与吸烟有关的疾病，戒烟仍有帮助。个人能获益多少，还要看吸烟史和身体情况。",
+    "advice": "挑一个戒烟日，提前清理烟具，跟同住的人说好不递烟。如果总在饭后想抽，可以先出门走走。反复尝试仍困难时，可找戒烟门诊帮忙。",
+    "keywords": "戒烟 控烟 烟草 香烟 尼古丁 吸烟 肺癌 smoking cessation",
+    "refs": [
+      [
+        "世界卫生组织 · 戒烟对健康的益处",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation"
+      ],
+      [
+        "世界卫生组织 · 制订戒烟计划",
+        "https://www.who.int/zh/campaigns/world-no-tobacco-day/2026/quit-today"
+      ]
+    ]
+  },
+  {
+    "id": "secondhand-smoke",
+    "title": "远离二手烟",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "家里和车里都不吸烟，能保护同住的人。开窗、开风扇或净化器都不能完全清除二手烟。",
+    "evidence": "世界卫生组织指出，即使自己从不抽烟，吸入别人的烟雾也会增加冠心病、肺癌等疾病的风险。美国疾控中心提示，一支烟产生的烟雾可以在室内停留几小时，还能通过门缝等处扩散到其他房间。",
+    "advice": "把家和车都定为无烟区，客人来也一样。家人暂时戒不掉时，请他们去远离门窗的室外吸烟，别在卫生间或厨房抽。",
+    "keywords": "二手烟 被动吸烟 室内禁烟 无烟环境 烟雾 secondhand smoke",
+    "refs": [
+      [
+        "世界卫生组织 · 烟草与尼古丁",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/tobacco"
+      ],
+      [
+        "美国疾控中心 · 如何让家人远离二手烟",
+        "https://www.cdc.gov/tobacco/secondhand-smoke/home.html"
+      ]
+    ]
+  },
+  {
+    "id": "alcohol",
+    "title": "少喝酒或不喝酒",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "不用为护心特意喝红酒。酒精会增加多种癌症和肝病风险，减少饮酒也能减少相关伤害。",
+    "evidence": "世界卫生组织把酒精列为明确的致癌物。饮酒增加食管癌、乳腺癌、肝癌等多种癌症风险，还与交通伤害、肝病等有关。除了总量，饮酒的频率和一次喝下多少也会影响风险，少量饮酒仍有风险。",
+    "advice": "聚会时提前准备无酒精饮品。若长期大量饮酒、停喝后会手抖或出汗，突然自行戒断可能有危险，应请医生协助。",
+    "keywords": "酒精 红酒 葡萄酒 白酒 啤酒 戒酒 少喝酒 适量饮酒 alcohol",
+    "refs": [
+      [
+        "世界卫生组织 · 饮酒的健康风险",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/alcohol"
+      ],
+      [
+        "英国国家医疗服务体系 · 酒精依赖与戒断",
+        "https://www.nhs.uk/conditions/alcohol-use-disorder/"
+      ]
+    ]
+  },
+  {
+    "id": "weight",
+    "title": "管理体重和腰围",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "腹部脂肪过多会增加健康风险。体重、腰围和健康状况要一起看，不能一味求轻。",
+    "evidence": "世卫组织指出，体脂过多会增加心脏病、中风、2 型糖尿病和部分癌症的风险。体质指数由身高和体重算出，只能间接反映体脂，腰围可提供补充信息。单看体重秤上的数字无法判断能活多久。",
+    "advice": "把规律运动和改善饮食作为起点，观察一段时间内的变化。若需要减重，可请医生或营养师根据健康情况一起定目标。",
+    "keywords": "减重 减肥 体重管理 肥胖 体脂 腰围 减脂 BMI overweight waist",
+    "refs": [
+      [
+        "世界卫生组织 · 超重对健康的影响",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/obesity-health-consequences-of-being-overweight"
+      ],
+      [
+        "世界卫生组织 · 肥胖和超重",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/obesity-and-overweight/"
+      ]
+    ]
+  },
+  {
+    "id": "social",
+    "title": "保持社会联系",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "遇到困难有人可找，平时也有人分享日常。稳定的社会联系和较低的死亡风险有关。",
+    "evidence": "研究者合并了 148 项研究、约 31 万人的数据，发现社会关系更紧密的人在随访中更可能存活。单问是否独居，得到的关联就弱得多。健康状况也会影响交友和出行，不能从中推出朋友越多寿命越长。",
+    "advice": "从一位想联系的人开始，每周约一次散步、通话或共餐。喜欢独处也可以保留自己的节奏，建立需要时能互相帮忙的联系。",
+    "keywords": "孤独 孤独感 人际关系 亲友 社交 社会支持 独居 loneliness social connection",
+    "refs": [
+      [
+        "PLOS 医学 · 社会关系与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/20668659/"
+      ]
+    ]
+  },
+  {
+    "id": "purpose",
+    "title": "培养生活目标感",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "有牵挂、有事情期待的人，在多项长期研究中死亡风险较低。小目标也可以让一天更有盼头。",
+    "evidence": "一项分析汇集欧美和亚洲约 49 万人的数据，发现自评生活目标感较强的人，随访中死亡风险较低。身体状况、心理健康和行为习惯可以解释部分关联，尚无法断定刻意设定目标就能延寿。",
+    "advice": "想想最近做什么事让自己觉得有意义，给它留个固定时段。可以是陪伴家人、照料植物或做志愿者，不必给自己增加压力。",
+    "keywords": "意义感 目标感 生活意义 志愿服务 心理健康 生きがい ikigai purpose",
+    "refs": [
+      [
+        "心理医学 · 生活目标感与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/42417009/"
+      ]
+    ]
+  },
+  {
+    "id": "mindfulness",
+    "title": "正念冥想",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "把注意力带回呼吸和当下，可能帮一些人缓解焦虑。放松带来的感受无法用来判断寿命。",
+    "evidence": "美国国家补充与整合健康中心介绍，一项合并 8 项研究的综述发现，正念冥想对缓解焦虑有一定帮助。不同课程可能同时包含讨论和其他训练，也有少数人练习后更焦虑或情绪低落。",
+    "advice": "在安静处坐一会儿，留意自然呼吸，走神时轻轻把注意力带回来。若明显不适就暂停，长期焦虑影响生活时应寻求专业帮助。",
+    "keywords": "冥想 正念 打坐 静心 心理压力 减压 焦虑 禅修 meditation mindfulness",
+    "refs": [
+      [
+        "美国国家补充与整合健康中心 · 冥想与正念的效果与安全性",
+        "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety"
+      ],
+      [
+        "美国国家补充与整合健康中心 · 焦虑与辅助疗法",
+        "https://www.nccih.nih.gov/health/anxiety-and-complementary-health-approaches"
+      ]
+    ]
+  },
+  {
+    "id": "learning",
+    "title": "学习新技能",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "学习摄影、手工等有挑战的新技能，可能让部分记忆能力受益。健脑软件的宣传要谨慎看待。",
+    "evidence": "美国国家老龄研究所介绍，一项研究中，学习数码摄影或拼布的老年人在记忆测试上的进步更大。研究主要测量认知表现，无法说明寿命延长。专门设计的认知训练结果，也未必适用于商业健脑应用。",
+    "advice": "挑一件需要不断练习又有兴趣的事，比如学习拍照、乐器或一门语言。给自己留出时间完成小作品，用进展衡量收获。",
+    "keywords": "益智游戏 健脑 终身学习 记忆力 认知训练 大脑 认知健康 brain training",
+    "refs": [
+      [
+        "美国国家老龄研究所 · 老年人的认知健康",
+        "https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults"
+      ]
+    ]
+  },
+  {
+    "id": "work-hours",
+    "title": "减少长期加班",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "持续超长工时和心脑血管风险升高有关。改善工作安排需要劳动者和用人单位共同参与。",
+    "evidence": "世卫组织与国际劳工组织分析多国研究，估计与每周工作 35～40 小时相比，每周工作至少 55 小时的人发生中风和死于缺血性心脏病的风险更高。这是人群间的比较，不能把 55 小时当成安全分界线。",
+    "advice": "把下班后的工作消息和额外任务也计入工时。若长时间超负荷，和团队讨论任务优先级、值班轮换及可保证的休息时段。",
+    "keywords": "过劳 过劳死 工作压力 熬夜 加班 工时 996 职业健康 long working hours",
+    "refs": [
+      [
+        "世界卫生组织与国际劳工组织 · 长工时与心脑血管风险",
+        "https://www.who.int/zh/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo"
+      ]
+    ]
+  },
+  {
+    "id": "greenspace",
+    "title": "亲近绿地",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "住处周围绿化较多与较低死亡风险有关。去公园走走，还是把活动和社交安排在一起的好办法。",
+    "evidence": "一项综述纳入 9 项长期跟踪研究，其中 7 项发现家附近绿化多与死亡风险较低有关。研究衡量的是住所周边的植被，无法精确得知居民实际在绿地待多久。收入、空气质量与运动习惯也可能影响结果。",
+    "advice": "挑一条方便到达、好走的林荫路或公园步道。有条件就和朋友约着走一段，不必为了所谓的长寿环境特意搬家。",
+    "keywords": "森林浴 自然疗法 绿地 公园 自然环境 园艺 森林 绿化 greenspace shinrin-yoku",
+    "refs": [
+      [
+        "柳叶刀星球健康 · 居住地绿化与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/31777338/"
+      ]
+    ]
+  },
+  {
+    "id": "indoor-air",
+    "title": "减少炉灶烟尘",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "烧柴、烧煤取暖和做饭都会产生细小颗粒。清洁燃料和炉灶能减少全家吸入的污染物。",
+    "evidence": "世界卫生组织指出，在通风较差的住房里，明火和低效炉灶燃烧木材、煤等产生的颗粒可深入肺部。长期家庭空气污染会增加中风、心脏病、慢性肺病和肺癌负担，常在炉旁的人尤其容易接触。",
+    "advice": "条件允许时，优先换用电灶等清洁设备，做饭时保持良好排风。使用煤或柴的家庭可了解当地的清洁取暖改造方案。",
+    "keywords": "空气污染 家庭空气 厨房 柴火 木柴 煤炭 取暖 炊烟 室内 烟尘 indoor air",
+    "refs": [
+      [
+        "世界卫生组织 · 家庭空气污染",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/household-air-pollution-and-health"
+      ]
+    ]
+  },
+  {
+    "id": "outdoor-air",
+    "title": "避开高污染空气",
+    "category": "生活习惯",
+    "level": "A",
+    "summary": "空气污染影响肺，也会影响心脏和血管。遇到严重烟霾，调整运动地点比硬在室外跑更合适。",
+    "evidence": "世界卫生组织的全球评估认为，细颗粒物相关的过早死亡中，很大一部分来自缺血性心脏病和中风。污染来源多半超出个人控制范围。个人能减少吸入量，持续改善空气质量还需要治理排放。",
+    "advice": "户外活动前看本地空气质量提示。遇到野火烟雾等严重污染时，尽量到空气较干净的室内活动，心肺疾病患者尤其要留意。",
+    "keywords": "空气质量 空气污染 雾霾 烟雾 空气净化 PM2.5 PM25 AQI air pollution",
+    "refs": [
+      [
+        "世界卫生组织 · 室外空气质量和健康",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/ambient-%28outdoor%29-air-quality-and-health"
+      ],
+      [
+        "美国疾控中心 · 减少野火烟雾暴露",
+        "https://www.cdc.gov/niosh/bulletin/2023/wildfire-smoke.html"
+      ]
+    ]
+  },
+  {
+    "id": "sauna",
+    "title": "蒸桑拿",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "芬兰一项长期研究中，常蒸桑拿的男性死亡风险较低。还不清楚有多少好处来自桑拿本身。",
+    "evidence": "研究人员跟踪了芬兰东部 2315 名中年男性，发现蒸桑拿较频繁者的心血管死亡和总体死亡风险较低。参加者自行选择桑拿频率，身体状况和生活方式可能不同。研究结论也未必适用于其他年龄和性别的人。",
+    "advice": "把桑拿当作休闲活动，酒后不要蒸，注意补水，感觉头晕就离开。有心脏病或对高温不耐受的人应先问医生。",
+    "keywords": "汗蒸 芬兰浴 热疗 桑拿浴 sauna heat therapy",
+    "refs": [
+      [
+        "JAMA 内科学 · 芬兰桑拿与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/25705824/"
+      ],
+      [
+        "克利夫兰诊所 · 桑拿的益处与安全事项",
+        "https://health.clevelandclinic.org/sauna-benefits"
+      ]
+    ]
+  },
+  {
+    "id": "cold-plunge",
+    "title": "冰浴与冬泳",
+    "category": "生活习惯",
+    "level": "D",
+    "summary": "突然浸入冷水会让呼吸、心跳和血压迅速变化。没有可靠证据支持用冰浴延寿。",
+    "evidence": "美国心脏协会指出，冷水浸泡的健康益处研究有限。突然入水会触发冷休克反应，让人不由自主地猛吸气，头在水下时可能呛水甚至溺水。心脏负荷也会骤增，对已有心脏问题的人尤其危险。",
+    "advice": "不要为追求抗衰老而骤然跳入冰水，更不要独自下水。若有心脏病史，请先与医生讨论适合自己的运动方式。",
+    "keywords": "冷水浴 冬泳 冰浴 冷暴露 冰水 冷疗 冷水浸泡 cold plunge ice bath",
+    "refs": [
+      [
+        "美国心脏协会 · 骤然入冷水的风险",
+        "https://www.heart.org/en/news/2022/12/09/youre-not-a-polar-bear-the-plunge-into-cold-water-comes-with-risks"
+      ]
+    ]
+  },
+  {
+    "id": "mediterranean",
+    "title": "地中海饮食",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "多吃蔬菜、全谷物、豆类和鱼，搭配橄榄油或坚果，有助于保护高风险人群的心脏。",
+    "evidence": "西班牙一项试验纳入 7447 名心血管风险较高的成年人。研究发现部分分组未按计划随机执行。2018 年修订分析仍显示，与接受低脂建议的人相比，采用地中海饮食并配橄榄油或坚果的人，心梗、中风或心血管死亡合计发生得更少。",
+    "advice": "可以用本地食材搭配，比如杂粮饭、番茄炖豆、清蒸鱼和一盘绿叶菜。重点是整桌饭怎么搭配，不用额外喝油或喝红酒。",
+    "keywords": "地中海饮食 橄榄油 坚果 鱼 心血管 PREDIMED Mediterranean diet",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 地中海饮食与心血管病一级预防（2018 年修订版）",
+        "https://pubmed.ncbi.nlm.nih.gov/29897866/"
+      ],
+      [
+        "美国心脏协会 · 地中海饮食怎么吃",
+        "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/Mediterranean-diet"
+      ]
+    ]
+  },
+  {
+    "id": "dash",
+    "title": "DASH 降压饮食",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "多吃蔬果、全谷物，搭配豆类和低脂奶，少吃过咸的食物。这套吃法有试验支持降血压。",
+    "evidence": "美国国家心肺血液研究所介绍，多项对照研究把 DASH 饮食与典型美式饮食作比较，发现前者有助降低血压。进一步减少钠摄入，血压还能下降。研究主要看了血压等指标，无法直接说明一个人能多活多久。",
+    "advice": "早饭试试燕麦和原味低脂奶，正餐多一道蔬菜，外卖酱料分开放。正在服用降压药时，定期记录血压，别自行停药。",
+    "keywords": "高血压 降血压 得舒饮食 舒压饮食 低盐饮食 脱脂奶 DASH diet",
+    "refs": [
+      [
+        "美国国家心肺血液研究所 · DASH 饮食的健康益处",
+        "https://www.nhlbi.nih.gov/health/dash/health-benefits"
+      ],
+      [
+        "美国国家心肺血液研究所 · 实践 DASH 饮食",
+        "https://www.nhlbi.nih.gov/health/dash/following-dash"
+      ]
+    ]
+  },
+  {
+    "id": "fruit-vegetables",
+    "title": "多吃蔬菜和水果",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "正餐加蔬菜，想吃甜食时选完整水果。果汁和整颗水果在长期研究里的表现并不相同。",
+    "evidence": "一项汇总 26 项跟踪研究的分析发现，吃蔬果较多的人死亡风险较低，每天约 5 份后关联逐渐趋缓，果汁没有显示同样的关联。世卫组织建议成年人每天吃至少 400 克蔬菜和水果，这里算的是两者总量。",
+    "advice": "试着把蔬菜分到几餐吃，水果挑方便带在身边的。冷冻蔬果也能用，购买时留意有没有额外添加糖、盐或浓稠酱汁。",
+    "keywords": "蔬果 蔬菜 水果 果汁 绿叶菜 抗氧化 fruit vegetables",
+    "refs": [
+      [
+        "Circulation · 26 项队列研究中的果蔬摄入与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/33641343/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "whole-grains",
+    "title": "全谷物与膳食纤维",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "把部分精米白面换成糙米、燕麦或杂豆，能增加纤维摄入，对血压和胆固醇也有好处。",
+    "evidence": "《柳叶刀》刊载的系列综述发现，吃纤维较多的人群死亡和多种慢病风险较低。对照试验则显示，增加纤维可改善血压和总胆固醇等指标。世卫组织建议成人每天从食物中摄入至少 25 克天然膳食纤维。",
+    "advice": "先在白米里加一部分糙米或燕麦，再按肠胃适应程度慢慢调整。25 克指食物所含的纤维量，不能直接按米饭的重量换算。",
+    "keywords": "谷物 全麦 燕麦 纤维 粗粮 主食 杂粮 糙米 低升糖 whole grain fiber fibre",
+    "refs": [
+      [
+        "柳叶刀 · 碳水化合物质量与人体健康",
+        "https://pubmed.ncbi.nlm.nih.gov/30638909/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "reduce-salt",
+    "title": "少吃盐",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "一天下来的盐包括酱油、调味包和加工食品里的钠。把这些都算上，成人每天盐宜少于 5 克。",
+    "evidence": "世界卫生组织指出，过多的钠会升高血压，增加心血管病风险。成人每天摄入的钠建议低于 2000 毫克，折合食盐约 5 克。做饭时少放盐很有用，也要留意原料本身和包装食品里已经有多少钠。",
+    "advice": "比较同类食品时，先看营养标签每 100 克的钠含量，再考虑自己吃多少。面汤少喝几口，酱油或调味包先放一部分再尝。",
+    "keywords": "食盐 减盐 低盐 酱油 钠 高血压 咸菜 限盐 sodium salt",
+    "refs": [
+      [
+        "世界卫生组织 · 减少钠摄入",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/sodium-reduction"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "salt-substitute",
+    "title": "含钾低钠盐",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "在中国部分中风高风险人群中，换用含钾低钠盐可减少中风。肾功能不好的人不能随意换。",
+    "evidence": "一项在中国 600 个村庄开展的随机试验，纳入有中风史或年满 60 岁且患高血压的人。与继续使用普通盐的村庄相比，改用部分氯化钾代替氯化钠的村庄，中风和死亡率更低。结果不能直接推广到所有人。",
+    "advice": "先减总量。肾功能受损、排钾可能受影响或正在用药的人，换盐前请问医生。世卫组织这条换盐建议不适用于孕妇和儿童。",
+    "keywords": "低钠盐 代盐 钾盐 氯化钾 高血钾 高血压 中风 SSaSS salt substitute",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 代盐对心血管事件和死亡的影响",
+        "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+      ],
+      [
+        "世界卫生组织 · 低钠盐使用建议与适用范围",
+        "https://www.ncbi.nlm.nih.gov/books/NBK612036/"
+      ]
+    ]
+  },
+  {
+    "id": "healthy-fats",
+    "title": "换一种食用油",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "把部分猪油、黄油换成不饱和脂肪较多的菜籽油或橄榄油，有助降低心血管事件风险。",
+    "evidence": "Cochrane 汇总持续至少两年的随机试验发现，减少饱和脂肪能降低多种心血管事件的合计风险，但对总体死亡率的影响很小或不明显。世卫组织建议用植物来源的不饱和脂肪替换饱和脂肪。",
+    "advice": "家常炒菜时，可用适量菜籽油、大豆油等替换猪油。也留意肥肉、奶油点心里的饱和脂肪，没必要在原有饮食上再额外加油。",
+    "keywords": "脂肪 不饱和脂肪 饱和脂肪 橄榄油 猪油 黄油 植物油 椰子油 反式脂肪 fats",
+    "refs": [
+      [
+        "Cochrane · 减少饱和脂肪摄入与心血管病",
+        "https://pubmed.ncbi.nlm.nih.gov/32827219/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "nuts",
+    "title": "适量吃坚果",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "常吃坚果的人在长期研究里死亡风险较低。可以选原味坚果换掉部分甜点或高盐零食。",
+    "evidence": "一项美国研究跟踪约 12 万名护士和其他卫生专业人员，发现更常吃坚果的人总体死亡风险较低。研究者考虑了多种健康因素，但参与者自行选择吃什么，仍不能把寿命差异全部归到坚果身上。",
+    "advice": "选无盐、无糖衣的坚果，吃之前分出一小份，别对着大袋一直吃。坚果过敏者应避开相关食物，改选其他适合的点心。",
+    "keywords": "坚果 核桃 花生 杏仁 腰果 坚果零食 nuts",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 坚果消费与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/24256379/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "plant-protein",
+    "title": "用豆类替换部分肉类",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "把一部分香肠、培根换成豆类或豆制品，保留蛋白质的同时也能改变整餐的营养搭配。",
+    "evidence": "美国两项长期研究纳入约 13 万人。按饮食记录推算，在总热量相同的情况下，用植物蛋白替换部分加工红肉蛋白与较低死亡风险有关。这种统计估算和安排人们实际换餐的随机试验有区别。",
+    "advice": "从熟悉的菜式试起。比如给肉末豆腐多放些豆腐，炖菜里用鹰嘴豆代替部分香肠。年纪大、食量小时也要吃够蛋白质。",
+    "keywords": "豆类 大豆 豆腐 豆制品 植物蛋白 蛋白质 红肉 鹰嘴豆 legumes plant protein",
+    "refs": [
+      [
+        "JAMA 内科学 · 植物和动物蛋白摄入与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/27479196/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "processed-meat",
+    "title": "少吃加工肉",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "香肠、培根、火腿等加工肉会增加结直肠癌风险。减少吃的频率比纠结偶尔一口更实际。",
+    "evidence": "国际癌症研究机构评估人体研究后认为，有充分证据表明加工肉会导致结直肠癌。致癌分类说的是证据有多确定，同一类别的物质造成的风险有多大可以很不一样。未经加工的红肉，相关证据也有所不同。",
+    "advice": "看看早餐、三明治和火锅里有没有经常重复出现的加工肉。可以轮换成鸡蛋、豆腐、鱼肉或新鲜禽肉，保留充足的蛋白质。",
+    "keywords": "香肠 火腿 培根 腊肉 腌肉 加工肉 红肉 大肠癌 结直肠癌 processed meat",
+    "refs": [
+      [
+        "世界卫生组织 · 红肉和加工肉类的致癌性",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "sugary-drinks",
+    "title": "用水替代甜饮料",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "汽水、加糖奶茶和果汁都可能带来不少糖。把常喝的一杯换成白水，就能少喝下不少糖。",
+    "evidence": "世卫组织建议，游离糖提供的热量应少于每日总热量的 10%，这类糖包括额外添加的糖以及蜂蜜和果汁里的糖。在一项跟踪约 1.5 万名 2 型糖尿病成人的研究中，常喝含糖饮料者心血管疾病和死亡风险更高。",
+    "advice": "口渴时先喝水，外卖奶茶先把甜度调低。想吃水果就直接吃，果汁即使标着无添加糖，天然含有的糖仍需要算进去。",
+    "keywords": "糖 控糖 戒糖 含糖饮料 游离糖 可乐 汽水 奶茶 果汁 喝水 饮水 sugary drinks",
+    "refs": [
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ],
+      [
+        "英国医学杂志 · 2 型糖尿病患者的饮料选择与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/37076174/"
+      ]
+    ]
+  },
+  {
+    "id": "fish",
+    "title": "用鱼替换部分肥肉",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "鱼能提供蛋白质，沙丁鱼等还富含欧米伽 3 脂肪酸。适量吃鱼是护心饮食的一部分。",
+    "evidence": "美国心脏协会指出，常吃鱼和海鲜与较低的心血管病风险有关，建议每周至少吃两次鱼。用鱼替换一些肥肉，还能减少饱和脂肪摄入。关于整条鱼的研究结果，不能直接当作购买鱼油胶囊的理由。",
+    "advice": "可以试试清蒸或烤鱼，轮换不同鱼种。备孕、孕期、哺乳期和给幼儿选鱼时，请按当地食品安全建议选择汞含量低的品种。",
+    "keywords": "鱼肉 海鱼 鱼类 水产 三文鱼 omega-3 欧米伽3 DHA EPA",
+    "refs": [
+      [
+        "美国心脏协会 · 鱼类与欧米伽 3 脂肪酸",
+        "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fish-and-omega-3-fatty-acids"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "plant-based",
+    "title": "以植物性食物为主",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "一餐全是素食，也可能全是精白主食和甜点。研究提示，植物性食物的种类和质量很重要。",
+    "evidence": "研究者汇总多项长期跟踪研究，发现偏爱健康植物性食物的人死亡风险较低，偏爱营养质量较差的植物性食物则呈相反趋势。两组生活习惯也可能不同。这些结果无法证明完全不吃动物性食物更长寿。",
+    "advice": "先增加全谷物、蔬菜和豆类的比例。选择纯素饮食时，尤其要安排可靠的维生素 B12 来源，还需关注钙、碘等营养素。",
+    "keywords": "纯素 素食 植物性饮食 蔬食 全植物 饮食模式 vegan vegetarian plant-based",
+    "refs": [
+      [
+        "Food & Function · 植物性饮食质量与死亡风险的系统综述",
+        "https://pubmed.ncbi.nlm.nih.gov/40018753/"
+      ],
+      [
+        "英国国家医疗服务体系 · 纯素饮食与营养",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      ]
+    ]
+  },
+  {
+    "id": "ultra-processed",
+    "title": "少吃超加工食品",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "经常吃高糖、高盐的即食零食与较高慢病风险相关。判断一款食物好不好，仍要看具体成分。",
+    "evidence": "多项长期研究汇总发现，超加工食品吃得越多，随访期间的心血管病和死亡风险往往越高。在饮食试验中，能量密度等差异也会影响人吃下多少，尚难分清多少风险来自加工过程本身。",
+    "advice": "先替换常吃的甜饮料、薯片和夹心点心。看配料和营养标签，也留意实际分量，别因为食物经过冷冻或包装就一概排斥。",
+    "keywords": "超加工食品 加工食品 零食 预包装 即食食品 食品添加剂 UPF NOVA",
+    "refs": [
+      [
+        "食品科学与营养评论 · 超加工食品与健康结局的综述",
+        "https://pubmed.ncbi.nlm.nih.gov/38363072/"
+      ],
+      [
+        "食品科学与营养评论 · 超加工食品与能量摄入的随机试验综述",
+        "https://pubmed.ncbi.nlm.nih.gov/42746678/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "tea",
+    "title": "日常喝茶",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "中国一项约 10 万人的研究发现，常喝茶与较低的心血管病和死亡风险有关。喜欢喝可以保留。",
+    "evidence": "China-PAR 项目在中国 15 个省份调查了约 10 万名成年人，中位随访 7.3 年。常喝茶者发生心血管病和因各种原因死亡的风险较低。不过喝茶习惯也可能与其他生活条件有关，单凭这项研究无法确认因果。",
+    "advice": "喜欢茶，可以用不加糖的茶代替部分甜饮料。放到不烫口再喝，若喝了影响睡眠，就把喝茶时间往前挪。",
+    "keywords": "绿茶 红茶 普洱 乌龙茶 饮茶 茶叶 茶多酚 茶水 tea China-PAR",
+    "refs": [
+      [
+        "欧洲预防心脏病学杂志 · China-PAR 喝茶与心血管风险研究",
+        "https://pubmed.ncbi.nlm.nih.gov/31914807/"
+      ],
+      [
+        "国际癌症研究机构 · 饮品温度与食管癌",
+        "https://www.iarc.who.int/media-centre-iarc-news-drinking-very-hot-beverages/"
+      ],
+      [
+        "美国疾控中心 · 不同年龄的睡眠需求与睡眠质量",
+        "https://www.cdc.gov/sleep/about/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "coffee",
+    "title": "喝咖啡",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "观察研究发现，喝咖啡的人群死亡风险往往较低。对咖啡因敏感的人，不必为了长寿硬喝。",
+    "evidence": "《英国医学杂志》刊登的综述发现，与不喝的人相比，每天喝三四杯咖啡的人群总体死亡风险较低。这一发现主要来自观察研究。杯子大小、冲泡浓度和个人耐受程度都不同，研究数字不适合作为每日任务。",
+    "advice": "留意咖啡因是否引起心悸或失眠，有不适就减量或改喝低因咖啡。怀孕、备孕、哺乳或正在用药时，可向医生了解适宜摄入量。",
+    "keywords": "咖啡 黑咖啡 咖啡因 美式 低因 coffee caffeine",
+    "refs": [
+      [
+        "英国医学杂志 · 咖啡摄入与多种健康结局",
+        "https://pubmed.ncbi.nlm.nih.gov/29167102/"
+      ],
+      [
+        "美国食品药品监督管理局 · 咖啡因摄入与不良反应",
+        "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+      ]
+    ]
+  },
+  {
+    "id": "hot-drinks",
+    "title": "热饮放凉再喝",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "常喝很烫的茶或其他饮料可能增加食管癌风险。先放凉一些，能保留喝热饮的习惯。",
+    "evidence": "国际癌症研究机构依据人群和动物研究，认为喝温度超过 65℃ 的极热饮品很可能增加食管癌风险。这个温度用于界定研究中的暴露，不能理解为正好低一度就完全没有风险，个人风险还受烟酒等因素影响。",
+    "advice": "刚泡好的茶、咖啡和热汤先晾一晾，不必着急入口。保温杯里的饮料即便已放了很久，喝之前也留意温度。",
+    "keywords": "滚烫 烫食 热茶 烫水 饮品温度 食道癌 食管癌 热汤 65度 very hot beverages",
+    "refs": [
+      [
+        "国际癌症研究机构 · 饮品温度与食管癌",
+        "https://www.iarc.who.int/media-centre-iarc-news-drinking-very-hot-beverages/"
+      ]
+    ]
+  },
+  {
+    "id": "time-restricted-eating",
+    "title": "限时进食",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "把每天吃饭的时间压到 8 小时内，真的能多减重吗？一项为期一年的中国试验没有发现明显优势。",
+    "evidence": "研究把 139 名肥胖者随机分成两组，两组都限制热量，其中一组还规定只在每天 8 小时内进食。一年后，两组在减重、体脂和代谢指标改善上的差别都不明显。试验没有检验这种吃法能否延长寿命。",
+    "advice": "若目的是减重，先考虑自己能长期坚持的饮食安排。孕期、哺乳期、有进食障碍史或使用胰岛素的人不宜自行尝试禁食。",
+    "keywords": "限时饮食 时间限制进食 间歇性断食 轻断食 16+8 16:8 168 过午不食 TRE time restricted eating",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 限时进食加限热量能否多减重",
+        "https://pubmed.ncbi.nlm.nih.gov/35443107/"
+      ],
+      [
+        "约翰斯·霍普金斯医学中心 · 间歇性禁食与不适用人群",
+        "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work"
+      ]
+    ]
+  },
+  {
+    "id": "intermittent-fasting",
+    "title": "间歇性禁食",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "隔日禁食、每周选几天少吃等方式有助部分人减重。和每天适量少吃相比，总体差别有限。",
+    "evidence": "《英国医学杂志》汇总了 99 项随机试验，参与者共 6582 人。多种禁食方式都能减轻体重，但相比持续限制热量，仅隔日禁食显示出小幅的额外减重优势。研究多关注体重和代谢，无法证明人能因此活得更久。",
+    "advice": "别把长时间挨饿当成目标。孕妇、哺乳期人群、有进食障碍史者应避免间歇性禁食。糖尿病患者改变进餐方式前应咨询医生。",
+    "keywords": "间歇性断食 轻断食 辟谷 5+2 5:2 隔日禁食 隔日断食 intermittent fasting ADF IF",
+    "refs": [
+      [
+        "英国医学杂志 · 不同间歇性禁食方式的对照分析",
+        "https://pubmed.ncbi.nlm.nih.gov/40533200/"
+      ],
+      [
+        "约翰斯·霍普金斯医学中心 · 间歇性禁食与不适用人群",
+        "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work"
+      ]
+    ]
+  },
+  {
+    "id": "calorie-restriction",
+    "title": "热量限制",
+    "category": "饮食营养",
+    "level": "C",
+    "summary": "长期少吃一点，可能改变某些衰老指标。人体试验还没证明这样做能延长寿命。",
+    "evidence": "为期两年的 CALERIE 试验中，健康的中青年参与者在限制热量组平均少摄入约 12% 的热量。一种按血液中 DNA 化学标记推算的衰老速度指标慢了约 2%～3%，另一些年龄指标没变。这个比例不能换算成延长的寿命。",
+    "advice": "限制热量仍需满足营养需要，还要留意肌肉和骨骼健康。如果有减重需求，请根据自身情况定目标，别照搬试验比例。",
+    "keywords": "热量限制 卡路里限制 少吃 七分饱 节食 能量限制 生物年龄 衰老时钟 CR CALERIE calorie restriction",
+    "refs": [
+      [
+        "美国国家老龄研究所 · 限制热量与衰老速度",
+        "https://www.nia.nih.gov/news/cutting-calories-may-slow-pace-aging-healthy-adults"
+      ],
+      [
+        "美国国家老龄研究所 · 限制热量和禁食的已知影响",
+        "https://www.nia.nih.gov/health/calorie-restriction-and-fasting-diets-what-do-we-know"
+      ]
+    ]
+  },
+  {
+    "id": "fasting-mimicking",
+    "title": "模拟禁食饮食",
+    "category": "饮食营养",
+    "level": "C",
+    "summary": "这种方案以特定的低热量饮食模拟禁食。试验中估算的生物年龄下降，不代表人真的年轻了几岁。",
+    "evidence": "研究者重新分析一项小型随机试验的数据，发现完成三个饮食周期后，参与者的部分代谢指标改善，模型估算的生物年龄中位数下降约 2.5 岁。这是根据检测结果计算的数值，尚不知道疾病或死亡风险会不会随之降低。",
+    "advice": "不建议把短期化验变化当作购买套餐或极端节食的依据。慢性病患者或正在用药的人改变饮食前，请与医生讨论。",
+    "keywords": "模拟断食 仿断食饮食 模拟禁食 断食模拟 生物年龄 FMD fasting mimicking diet",
+    "refs": [
+      [
+        "自然通讯 · 模拟禁食饮食与生物年龄指标",
+        "https://pubmed.ncbi.nlm.nih.gov/38378685/"
+      ],
+      [
+        "约翰斯·霍普金斯医学中心 · 间歇性禁食与不适用人群",
+        "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work"
+      ]
+    ]
+  },
+  {
+    "id": "keto",
+    "title": "生酮饮食",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "大幅限制碳水化合物可能帮助部分人减重，也可能升高俗称“坏胆固醇”的低密度脂蛋白胆固醇。",
+    "evidence": "一项汇总多篇随机试验综述的研究发现，部分生酮饮食能降低体重和甘油三酯，但也有研究观察到低密度脂蛋白胆固醇升高。不同食谱和人群的结果并不一致，短期血脂或体重变化不足以判断寿命。",
+    "advice": "不必为了延寿把主食全部去掉。若因治疗需要考虑生酮饮食，应请专业人员安排食谱，并跟踪血脂和营养状况。",
+    "keywords": "生酮 低碳水 低碳 高脂 断碳 减重 ketogenic diet keto LDL",
+    "refs": [
+      [
+        "BMC 医学 · 生酮饮食对健康指标的影响",
+        "https://pubmed.ncbi.nlm.nih.gov/37231411/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  },
+  {
+    "id": "blue-zones",
+    "title": "蓝区长寿饮食",
+    "category": "饮食营养",
+    "level": "B",
+    "summary": "长寿地区的人到底吃什么？撒丁岛研究发现，当地人的餐桌也在变化，很难归纳出固定的长寿食谱。",
+    "evidence": "意大利撒丁岛的一项研究访问了 150 名 90～101 岁的居民，发现橄榄油、禽肉等食物摄入的变化与某些日常活动能力有关。这些参与者已经长寿，研究缺少早逝者作比较，也需要老人回忆过去的饮食。",
+    "advice": "借鉴当地使用多种食材的做法就好。挑本地容易买到、负担得起的蔬菜、谷物和蛋白质食物，不必追逐特定产地。",
+    "keywords": "蓝区 蓝色地带 百岁老人 长寿村 撒丁岛 长寿地区 地中海 blue zones",
+    "refs": [
+      [
+        "Nutrients · 撒丁岛长寿地区的饮食变化",
+        "https://pubmed.ncbi.nlm.nih.gov/33925037/"
+      ],
+      [
+        "世界卫生组织 · 健康饮食",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/healthy-diet"
+      ]
+    ]
+  }
+]

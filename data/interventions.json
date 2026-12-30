@@ -1,0 +1,598 @@
+[
+  {
+    "id": "metformin",
+    "title": "二甲双胍",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "二甲双胍能帮助部分高风险人群预防糖尿病，但长期随访没发现他们因此活得更久。",
+    "evidence": "美国糖尿病预防计划把有较高患病风险的成年人随机分组。经过约 21 年随访，最初分到二甲双胍组的人比安慰剂组少得了糖尿病，但两组因各种原因死亡的风险几乎一样。试验后期用药安排有调整，也没有专门研究健康人。",
+    "advice": "不建议没有相关医疗需要的人自行服用。如果医生已为你开药，控制血糖仍有独立价值，不要因为这项研究自行停药。",
+    "keywords": "metformin TAME 二甲 双胍 糖尿病 降糖药 抗老",
+    "refs": [
+      [
+        "Diabetes Care · 美国糖尿病预防计划的长期死亡率随访",
+        "https://pubmed.ncbi.nlm.nih.gov/34697033/"
+      ]
+    ]
+  },
+  {
+    "id": "rapamycin",
+    "title": "雷帕霉素",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "人体研究看到部分免疫和心血管指标改善，能否延长寿命、长期服用是否安全还不清楚。",
+    "evidence": "一篇系统综述汇总了成年人使用雷帕霉素及同类药的研究。部分免疫、皮肤和心血管指标出现改善，肌肉和神经系统等方面却没有明显变化。即使某些器官短期表现好转，也无法据此判断一个人能多活多久。",
+    "advice": "一些已有老年相关疾病的受试者出现更多感染，血脂也有所升高。不要照搬网上的抗衰用药方案，因病用药则遵医嘱。",
+    "keywords": "西罗莫司 依维莫司 雷帕霉素 rapamycin sirolimus mTOR 免疫抑制剂",
+    "refs": [
+      [
+        "Lancet Healthy Longevity · 雷帕霉素及其衍生物的人体研究综述",
+        "https://pubmed.ncbi.nlm.nih.gov/38310895/"
+      ]
+    ]
+  },
+  {
+    "id": "nmn",
+    "title": "NMN 与 NR",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "这两种补剂能改变血液里的 NAD+ 相关指标，但老年人吃了以后，握力和走路速度未必改善。",
+    "evidence": "细胞利用 NAD+ 参与能量代谢，NMN 和 NR 是合成它的原料。短期试验常能测到血中相关物质增加，但汇总老年人的试验后，研究者没找到它们能稳定保住肌肉和体力的证据。单看 NMN，握力和步速也没有明显改善。",
+    "advice": "评估补剂时可以先问有没有改善日常活动能力。几周或几个月的耐受性数据，也无法保证常年服用安全。",
+    "keywords": "烟酰胺单核苷酸 烟酰胺核糖 NAD NAD+ NAD⁺ 逆龄 细胞能量 长生药 nicotinamide",
+    "refs": [
+      [
+        "Ageing Research Reviews · 提高 NAD+ 水平的健康效果",
+        "https://pubmed.ncbi.nlm.nih.gov/41655607/"
+      ],
+      [
+        "J Cachexia Sarcopenia Muscle · NMN、NR 和肌肉功能",
+        "https://pubmed.ncbi.nlm.nih.gov/40275690/"
+      ]
+    ]
+  },
+  {
+    "id": "nad-infusion",
+    "title": "NAD+ 抗衰输液",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "把 NAD+ 直接输进血管没有可靠的延寿证据，配制不当还可能引发严重寒战和呕吐。",
+    "evidence": "一篇综述检索到 2025 年 10 月，没有找到符合要求、能评价直接注射 NAD+ 抗衰效果的临床试验。研究物质进到血液后如何变化的试验，也回答不了人会不会少生病。美国药监部门还收到注射后发生严重反应的报告。",
+    "advice": "别把美容机构的输液当作保养项目。食品级原料未经适当处理就用于注射，可能带入微生物或细菌产生的毒素。",
+    "keywords": "辅酶一 辅酶Ⅰ 抗衰针 静脉注射 逆龄点滴 NAD NAD⁺ NAD+ IV",
+    "refs": [
+      [
+        "Ageing Research Reviews · 提高 NAD+ 水平的健康效果",
+        "https://pubmed.ncbi.nlm.nih.gov/41655607/"
+      ],
+      [
+        "美国 FDA · 注射用 NAD+ 的配制与不良反应通报",
+        "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding"
+      ]
+    ]
+  },
+  {
+    "id": "resveratrol",
+    "title": "白藜芦醇",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "在意大利老年人中，日常吃进更多白藜芦醇的人，死亡风险并没有明显降低。",
+    "evidence": "研究者随访了 783 名至少 65 岁的意大利居民，用尿液中白藜芦醇的代谢产物估计摄入量。水平高低与死亡、心血管病或癌症都没有明确关联。这项研究看的是日常饮食，无法用来推算高浓度胶囊的效果。",
+    "advice": "想吃葡萄就把它当水果，无需为摄取白藜芦醇而喝红酒。宣传补剂时若引用食物研究，留意两者的剂量和形式差异。",
+    "keywords": "resveratrol 红酒 红葡萄酒 葡萄皮 多酚 抗氧化 SIRT1",
+    "refs": [
+      [
+        "JAMA Internal Medicine · 白藜芦醇与社区老年人的死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/24819981/"
+      ]
+    ]
+  },
+  {
+    "id": "taurine",
+    "title": "牛磺酸",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "补充牛磺酸曾让小鼠活得更久，但不同人群的血液检测并不支持越老就越缺的说法。",
+    "evidence": "2023 年的动物实验观察到，补充牛磺酸后小鼠寿命延长。2025 年另一项研究反复检测了三个地区的人群，发现血中牛磺酸水平随年龄增长可能升高，也可能持平。动物的结果尚未成为人体延寿证据。",
+    "advice": "不要仅凭年龄就认定自己需要补牛磺酸，也不必为了延寿去买能量饮料。看到动物实验时，先找有没有同样追踪人类寿命的研究。",
+    "keywords": "taurine 功能饮料 能量饮料 氨基酸",
+    "refs": [
+      [
+        "Science · 牛磺酸与动物衰老",
+        "https://pubmed.ncbi.nlm.nih.gov/37289866/"
+      ],
+      [
+        "Science · 牛磺酸能否作为衰老指标",
+        "https://pubmed.ncbi.nlm.nih.gov/40472098/"
+      ]
+    ]
+  },
+  {
+    "id": "spermidine",
+    "title": "亚精胺",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "一项为期一年的试验里，觉得记性变差的老年人补充亚精胺后，主要记忆测试没有改善。",
+    "evidence": "研究者把 100 名自觉记忆或思维下降的人随机分组，分别服用富含亚精胺的小麦胚芽提取物或安慰剂。两组辨别相似记忆的能力没有明显差别。事后分析中出现的潜在好处，仍需独立研究验证，试验也未追踪寿命。",
+    "advice": "持续出现记忆问题时，记录具体表现，尽早寻求专业评估。产品宣称能帮助细胞清理废物，仍不能说明它能预防痴呆。",
+    "keywords": "spermidine 精胺 自噬 小麦胚芽 记忆力",
+    "refs": [
+      [
+        "JAMA Network Open · 亚精胺与老年人认知表现随机试验",
+        "https://pubmed.ncbi.nlm.nih.gov/35616942/"
+      ]
+    ]
+  },
+  {
+    "id": "urolithin-a",
+    "title": "尿石素 A",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "部分肌肉更耐疲劳，但六分钟内能走多远并没有明显变化，离证明延寿还有距离。",
+    "evidence": "研究人员让 65 至 90 岁的成年人随机服用尿石素 A 或安慰剂。四个月的试验中，部分肌肉耐力测试有好转，但预先选定的两项主要结果，即六分钟步行距离和手部肌肉产生能量的最大能力，都没有明显改善。",
+    "advice": "遇到声称能让线粒体恢复活力的补剂，看看研究是否测量了走路、爬楼等日常能力，不要仅凭单项肌肉测试购买。",
+    "keywords": "urolithin A 尿石素A 石榴 线粒体自噬 肌肉耐力",
+    "refs": [
+      [
+        "JAMA Network Open · 尿石素 A 与肌肉耐力的随机试验",
+        "https://pubmed.ncbi.nlm.nih.gov/35050355/"
+      ]
+    ]
+  },
+  {
+    "id": "glynac",
+    "title": "甘氨酸与乙酰半胱氨酸",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "两种成分合用在小试验中改善了部分体能和抗氧化指标，能否长期防病还不知道。",
+    "evidence": "这种组合简称 GlyNAC。研究者将 24 名老年人随机分成两组，连续观察 16 周。补充组体内一种叫谷胱甘肽的抗氧化物质有所增加，部分体能指标也改善了。每组只有 12 人，无法判断多年后是否少生病或更长寿。",
+    "advice": "留意宣传中提到的试验人数和观察时间。不要照着配方自行搭配多种补剂或药品，正在治疗疾病的人应先和医生讨论。",
+    "keywords": "GlyNAC NAC 甘氨酸 N-乙酰半胱氨酸 谷胱甘肽 氧化应激",
+    "refs": [
+      [
+        "J Gerontol A · GlyNAC 与老年人体能的随机试验",
+        "https://pubmed.ncbi.nlm.nih.gov/35975308/"
+      ]
+    ]
+  },
+  {
+    "id": "akg",
+    "title": "α-酮戊二酸",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "广告中的“年轻八岁”来自一次检测分数的变化，研究没有证明寿命能延长八年。",
+    "evidence": "研究者回顾了 42 人服用含 α-酮戊二酸和维生素的复合产品前后的检测结果。约七个月后，用 DNA 上的化学标记估算出来的年龄平均下降了近八岁。没有安慰剂组，也无法分清是哪种成分起作用，更没有测量寿命。",
+    "advice": "遇到以“生物年龄”推销的产品，先问研究是否设了对照组，是否记录发病或死亡。不要按年龄分数的变化换算能多活几年。",
+    "keywords": "AKG CaAKG α酮戊二酸钙 阿尔法酮戊二酸 生物年龄 甲基化 表观遗传时钟",
+    "refs": [
+      [
+        "Aging · 含 α-酮戊二酸的复合补剂与 DNA 甲基化年龄",
+        "https://pubmed.ncbi.nlm.nih.gov/34847066/"
+      ]
+    ]
+  },
+  {
+    "id": "fish-oil",
+    "title": "鱼油补剂",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "两万多人的随机试验没有发现，普通中老年人每天服用鱼油能降低整体死亡风险。",
+    "evidence": "美国 VITAL 试验将 25,871 人随机分组，随访约五年。补充海洋来源的 Omega-3 脂肪酸后，心肌梗死这一个项目有所减少，但合并心梗、中风和心血管死亡来评估，两组差异不明显，癌症和总死亡风险也没有明显降低。",
+    "advice": "这项试验研究的是日常补充鱼油。不要据此改变医生针对特定血脂问题开出的治疗方案，也别把鱼油胶囊等同于吃鱼。",
+    "keywords": "鱼油 深海鱼油 omega-3 Omega3 ω-3 EPA DHA 不饱和脂肪酸 VITAL",
+    "refs": [
+      [
+        "新英格兰医学杂志 · VITAL 鱼油与心血管病及癌症预防试验",
+        "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+      ]
+    ]
+  },
+  {
+    "id": "vitamin-d",
+    "title": "补充维生素 D",
+    "category": "药物补剂",
+    "level": "B",
+    "summary": "年龄会影响补充建议。75 岁以上人群可能有一定获益，不能推及所有健康成年人。",
+    "evidence": "美国 VITAL 试验中，中老年人补充维生素 D 没有明显减少癌症和重大心血管事件。综合更多研究后，内分泌学会认为，75 岁及以上人群补充维生素 D 或可降低死亡风险，因此给出有条件的建议，获益仍有不确定性。",
+    "advice": "健康的 50 至 74 岁成年人一般无需在推荐摄入量之外额外补充。若已确诊缺乏或有其他医疗需要，应按自己的情况与医生讨论。",
+    "keywords": "维生素D 维D D3 骨骼 胆钙化醇 vitamin D 老年人 营养 VITAL",
+    "refs": [
+      [
+        "内分泌学会 · 维生素 D 预防疾病指南",
+        "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease"
+      ],
+      [
+        "新英格兰医学杂志 · VITAL 维生素 D 与癌症及心血管病预防试验",
+        "https://pubmed.ncbi.nlm.nih.gov/30415629/"
+      ]
+    ]
+  },
+  {
+    "id": "multivitamin",
+    "title": "复合维生素",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "追踪约 39 万名成年人的研究发现，每天吃复合维生素的人并没有更低的死亡风险。",
+    "evidence": "美国三项人群研究合并分析了 390,124 名入组时没有癌症等慢性病的成年人，最长跟踪 27 年。研究者考虑了饮食和其他生活习惯后，仍未发现每天服用复合维生素与死亡风险降低有关。观察研究也无法排除所有干扰因素。",
+    "advice": "先明确自己的饮食有没有缺口，再考虑需要补哪一种。研究结论不能用来否定医生为纠正特定营养缺乏开出的补充方案。",
+    "keywords": "复合维生素 复合维他命 多种维生素 多维片 multivitamin 营养补剂",
+    "refs": [
+      [
+        "JAMA Network Open · 三项美国人群研究中的复合维生素与死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/38922615/"
+      ]
+    ]
+  },
+  {
+    "id": "antioxidant-supplements",
+    "title": "抗氧化补剂",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "补充维生素 E 或 β-胡萝卜素未见延寿好处，吸烟者补充后者还可能增加肺癌风险。",
+    "evidence": "Cochrane 汇总了健康人和患者参加的随机对照试验。在结果较可靠的试验里，补充 β-胡萝卜素或维生素 E 的人死亡风险略高，补充维生素 C 或硒则未见明显降低。实验室里能清除自由基，不能保证人因此更健康。",
+    "advice": "不要为防癌或保护心脏而自行补充维生素 E 和 β-胡萝卜素。吸烟或工作时接触石棉的人尤其要留意产品配料表。",
+    "keywords": "维生素E 维生素C 维E VE VC 胡萝卜素 β胡萝卜素 β-胡萝卜素 硒 抗氧化剂 自由基",
+    "refs": [
+      [
+        "Cochrane · 抗氧化补剂与死亡风险",
+        "https://www.cochrane.org/evidence/CD007176_antioxidant-supplements-prevention-mortality-healthy-participants-and-patients-various-diseases"
+      ],
+      [
+        "美国预防服务工作组 · 用维生素预防癌症和心血管病的建议",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication"
+      ]
+    ]
+  },
+  {
+    "id": "coq10",
+    "title": "辅酶 Q10 与硒",
+    "category": "药物补剂",
+    "level": "B",
+    "summary": "瑞典一项老年人试验观察到心血管死亡减少，但不能断定单吃辅酶 Q10 就能延寿。",
+    "evidence": "在 443 名 70 至 88 岁的瑞典人中，研究者比较了同时补充辅酶 Q10 和硒与服用安慰剂的效果。约五年后，两组死于心血管病的比例分别为 5.9% 和 12.6%。这项研究不能区分两种成分的作用，也不代表所有人都能获益。",
+    "advice": "辅酶 Q10 可能与华法林或胰岛素相互影响。正在接受相关治疗的人，先让医生或药师核对用药，避免自行加用。",
+    "keywords": "辅酶Q10 CoQ10 泛醌 Coenzyme Q10 硒 线粒体 心脏 心血管",
+    "refs": [
+      [
+        "International Journal of Cardiology · 瑞典老年人硒与辅酶 Q10 试验",
+        "https://pubmed.ncbi.nlm.nih.gov/22626835/"
+      ],
+      [
+        "美国 NCCIH · 辅酶 Q10 的研究与用药风险",
+        "https://www.nccih.nih.gov/health/coenzyme-q10"
+      ]
+    ]
+  },
+  {
+    "id": "creatine",
+    "title": "肌酸配合力量训练",
+    "category": "药物补剂",
+    "level": "B",
+    "summary": "老年人练力量时补充肌酸，肌力可能多提高一点。能否因此减少失能或延长寿命仍不清楚。",
+    "evidence": "一篇汇总 11 项随机试验的研究把力量训练配合肌酸和单做训练相比较。补充肌酸的老年人平均肌力略有提高，但肌肉量和日常活动能力方面的优势不明确。研究着重看体能，无法据此判断死亡风险会不会降低。",
+    "advice": "有增肌需求时，先建立可持续的力量训练习惯，再评估是否需要额外补充。只吃肌酸却不训练，不能套用这里的结果。",
+    "keywords": "creatine 一水肌酸 增肌 抗阻训练 肌肉 肌少症",
+    "refs": [
+      [
+        "Frontiers in Nutrition · 老年人力量训练与肌酸的系统综述",
+        "https://pubmed.ncbi.nlm.nih.gov/42712402/"
+      ]
+    ]
+  },
+  {
+    "id": "collagen",
+    "title": "口服胶原蛋白",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "部分试验报告皮肤状态有所改善，但单独分析没有药企资助的试验，就看不到明确效果。",
+    "evidence": "研究者汇总了 23 项随机试验，共 1,474 人。整体分析中，皮肤含水量、弹性和皱纹有所改善。但按经费来源分组后，没有药企资助的试验未发现这些好处。即使外观真的改变，研究也没有回答身体其他器官是否衰老得更慢。",
+    "advice": "比较产品时留意研究经费来源、对照组和实际测量的结果。若目标是延寿，没有理由依据皮肤检测数据长期购买胶原饮。",
+    "keywords": "胶原蛋白肽 小分子胶原 胶原饮 水解胶原 美容 抗皱 collagen",
+    "refs": [
+      [
+        "American Journal of Medicine · 口服胶原蛋白与皮肤老化的系统综述",
+        "https://pubmed.ncbi.nlm.nih.gov/40324552/"
+      ]
+    ]
+  },
+  {
+    "id": "growth-hormone",
+    "title": "生长激素抗衰",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "健康老人注射生长激素后，身体成分虽有小幅变化，水肿、关节痛等副作用却更多。",
+    "evidence": "一篇综述分析了健康老年人的随机对照试验。用生长激素后，参与者平均少了约两公斤脂肪，非脂肪部分的体重增加约两公斤，总体重变化不明显。增加的部分不能都算作肌肉，研究也没有显示寿命延长。",
+    "advice": "不要为减脂或抗老自行注射生长激素。如果担心真正的激素缺乏，应请内分泌科评估，不能凭年龄或外形决定治疗。",
+    "keywords": "HGH GH rhGH 生长素 生长荷尔蒙 抗衰针 growth hormone",
+    "refs": [
+      [
+        "Annals of Internal Medicine · 健康老年人使用生长激素的收益与风险",
+        "https://pubmed.ncbi.nlm.nih.gov/17227934/"
+      ]
+    ]
+  },
+  {
+    "id": "dhea",
+    "title": "补充 DHEA",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "这种激素补充后，验血数值确实升了，但老年人的肌力、体能和生活质量没有明显改善。",
+    "evidence": "DHEA 的中文名是脱氢表雄酮。一项为期两年的随机试验纳入 87 名男性和 57 名女性，他们体内这种激素的相关指标较低。补充后，血液检测结果上升，但身体利用血糖的能力、肌力和生活质量都未见有意义的改善。",
+    "advice": "不要只为让激素化验单恢复年轻时的数字而补充。疲乏或无力有多种原因，先向医生说明症状、病史和正在用的药。",
+    "keywords": "DHEA 青春素 脱氢表雄酮 脱氢异雄酮 激素 肾上腺",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 老年男女补充 DHEA 的两年随机试验",
+        "https://pubmed.ncbi.nlm.nih.gov/17050889/"
+      ]
+    ]
+  },
+  {
+    "id": "testosterone",
+    "title": "睾酮补充",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "部分睾酮偏低的老年男性治疗后性功能有所改善，但活力没有明显提高，也没有延寿证据。",
+    "evidence": "研究人员给有相关症状且睾酮偏低的老年男性随机使用睾酮凝胶或安慰剂，一年后观察到性功能有所好转，但用量表评估的精力并未明显改善。研究的对象经过筛选，结果不能套用到激素水平正常的人身上。",
+    "advice": "内分泌学会不建议给所有睾酮偏低的 65 岁及以上男性常规补充。需要结合症状和复查结果判断，近期有生育计划者尤其要先咨询医生。",
+    "keywords": "testosterone 睾丸酮 睾酮替代 TRT 雄激素 男性更年期",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 老年男性睾酮治疗试验",
+        "https://pubmed.ncbi.nlm.nih.gov/26886521/"
+      ],
+      [
+        "内分泌学会 · 男性性腺功能减退的睾酮治疗指南",
+        "https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy"
+      ]
+    ]
+  },
+  {
+    "id": "menopausal-hormones",
+    "title": "绝经后激素治疗",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "激素能缓解部分更年期症状，但无症状的人为了预防慢性病而使用，总体获益并不明确。",
+    "evidence": "美国预防服务工作组评估了自然绝经、没有相关症状的人使用全身性激素预防慢性病的研究。综合好处和风险，未发现总体净获益。大型试验中，部分方案还增加了血栓或中风的风险。这个结论不适用于治疗潮热等症状。",
+    "advice": "如果潮热、盗汗等症状影响生活，可和医生评估治疗的利弊。提前绝经或手术造成绝经的人，也需要单独讨论自己的情况。",
+    "keywords": "雌激素 孕激素 更年期 激素替代疗法 MHT HRT 绝经期 hormone",
+    "refs": [
+      [
+        "美国预防服务工作组 · 绝经后用激素预防慢性病的建议",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/menopausal-hormone-therapy-preventive-medication"
+      ],
+      [
+        "北美绝经学会 · 激素治疗立场声明",
+        "https://pubmed.ncbi.nlm.nih.gov/35797481/"
+      ]
+    ]
+  },
+  {
+    "id": "melatonin",
+    "title": "褪黑素",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "短期使用可能帮助缓解时差，但没有可靠证据支持每晚长期服用褪黑素来抗衰老。",
+    "evidence": "飞越多个时区后，一些旅客服用褪黑素，时差引起的不适有所减轻。研究主要记录短期睡眠和白天的感受，不能说明长期服用能延寿。对于慢性失眠，常规使用的有效性和长期安全性证据也有限。",
+    "advice": "如果长期失眠，先请医生评估原因，可以了解针对失眠的认知行为治疗。不要因为褪黑素也是人体分泌的激素就自行长期加量。",
+    "keywords": "melatonin 褪黑激素 松果体 睡眠 倒时差 失眠 睡眠激素",
+    "refs": [
+      [
+        "美国 NCCIH · 褪黑素的用途和安全性",
+        "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"
+      ]
+    ]
+  },
+  {
+    "id": "ginseng",
+    "title": "人参与红参",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "有些人服用人参后可能感觉没那么累，但这种短期变化不能证明抗衰老，更不能证明长寿。",
+    "evidence": "美国国立卫生研究院下属的 NCCIH 汇总指出，单用人参对一般性疲劳可能略有帮助。针对血糖控制的研究结果却不一致。关于能否延缓衰老，目前仍缺少可靠资料，长期服用的安全性也不够清楚。",
+    "advice": "人参可能引起失眠、干扰凝血或影响血糖。患糖尿病、存在凝血问题或正在用药的人，先和医生核对风险。",
+    "keywords": "人参 红参 高丽参 白参 参汤 补气 中药 中医 养生 Panax ginseng",
+    "refs": [
+      [
+        "美国 NCCIH · 人参的用途和安全性",
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    ]
+  },
+  {
+    "id": "astragalus",
+    "title": "黄芪",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "黄芪常被用来“补气”。一些试验研究了它对血糖的影响，仍不能据此推断能延年益寿。",
+    "evidence": "一篇综述分析了 20 项研究，涉及 953 名 2 型糖尿病患者。与单用二甲双胍相比，加用黄芪的人有些血糖指标更好。不过，多数研究质量较低，结果可能有偏差，研究也没有回答健康人喝黄芪水能否延寿。",
+    "advice": "自身免疫病患者应避免自行服用黄芪。它也可能影响抑制免疫系统的药物，正在接受这类治疗时请先咨询医生。",
+    "keywords": "黄芪水 北芪 黄耆 补气 中医 草药 中药 免疫力 astragalus",
+    "refs": [
+      [
+        "美国 NCCIH · 黄芪的临床研究与风险",
+        "https://www.nccih.nih.gov/health/astragalus"
+      ]
+    ]
+  },
+  {
+    "id": "ginkgo",
+    "title": "银杏叶提取物",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "三项大型研究都没发现银杏叶补剂能预防痴呆，用它来保护大脑、延长寿命也缺少依据。",
+    "evidence": "在其中一项试验里，超过 3,000 名至少 75 岁、认知正常或只有轻微认知问题的人，随机服用银杏叶补剂或安慰剂。经过约六年随访，两组患痴呆的比例没有明显差异，单看阿尔茨海默病也一样。",
+    "advice": "银杏可能增加服用华法林等抗凝药人群的出血风险。若发现自己或家人记忆明显变差，及早就医查找原因。",
+    "keywords": "银杏叶片 白果 银杏提取物 Ginkgo biloba 健脑 记忆 认知障碍 痴呆",
+    "refs": [
+      [
+        "美国 NCCIH · 银杏与预防痴呆的证据",
+        "https://www.nccih.nih.gov/health/ginkgo"
+      ]
+    ]
+  },
+  {
+    "id": "green-tea-extract",
+    "title": "绿茶提取物",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "浓缩绿茶胶囊可能让部分血脂指标小幅下降，但缺少延寿证据，还有少数肝损伤报告。",
+    "evidence": "一些随机试验发现绿茶产品略微降低了总胆固醇和常说的“坏胆固醇”，对甘油三酯影响不明显。研究中常用的是提取物。至于日常喝绿茶与各种癌症风险的关系，各项研究结果不一致，不能直接用来支持服用浓缩胶囊。",
+    "advice": "肝损伤报告多涉及浓缩片剂或胶囊。正在使用阿托伐他汀等药物的人尤其要先咨询药师，绿茶提取物可能改变血中药物浓度。",
+    "keywords": "茶多酚 EGCG 茶儿茶素 儿茶素 抗氧化 绿茶胶囊 green tea extract",
+    "refs": [
+      [
+        "美国 NCCIH · 绿茶及其提取物的研究与用药风险",
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    ]
+  },
+  {
+    "id": "curcumin",
+    "title": "姜黄素",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "有些试验发现姜黄素可能缓解膝关节疼痛，但没有证明它能让全身衰老得更慢。",
+    "evidence": "研究者汇总了口服姜黄或姜黄素缓解膝骨关节炎的试验，发现疼痛、僵硬等症状可能有所改善。不同配方被人体吸收的程度不一样，仍需质量更高的研究。这些试验无法证实长期服用能延寿。",
+    "advice": "部分强调高吸收率的产品有肝损伤报告。如果服用后出现尿色变深、皮肤或眼白变黄等情况，应停用并及时就医。",
+    "keywords": "姜黄 咖喱 姜黄素 抗炎 消炎 curcumin turmeric 中药",
+    "refs": [
+      [
+        "美国 NCCIH · 姜黄与姜黄素的临床证据和安全性",
+        "https://www.nccih.nih.gov/health/turmeric"
+      ]
+    ]
+  },
+  {
+    "id": "reishi",
+    "title": "灵芝",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "灵芝常被称为“仙草”，但临床试验连改善部分心血管风险指标的效果都未能确认。",
+    "evidence": "Cochrane 收录了五项灵芝试验，共 398 人。可用于统计分析的三项研究纳入了 2 型糖尿病患者。与安慰剂比较，没有发现灵芝能明确改善长期血糖水平、总胆固醇等指标。研究时间只有几个月，无法评价延寿效果。",
+    "advice": "不要用灵芝或孢子粉替代降糖、调脂治疗。比较宣传资料时，留意试验里用的具体制剂和实际售卖的产品是否一致。",
+    "keywords": "灵芝孢子粉 破壁灵芝 赤芝 紫芝 仙草 中药 中医 Ganoderma lucidum reishi",
+    "refs": [
+      [
+        "Cochrane · 灵芝与心血管危险因素",
+        "https://www.cochrane.org/evidence/CD007259_ganoderma-lucidum-mushroom-lingzhireishi-treating-cardiovascular-risk-factors"
+      ]
+    ]
+  },
+  {
+    "id": "cordyceps",
+    "title": "冬虫夏草",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "少数研究关注慢性肾病患者的化验指标，质量有限，无法支持健康人吃虫草延寿。",
+    "evidence": "Cochrane 汇总的 22 项研究共有 1,746 名慢性肾病患者。部分人接受常规治疗时加用虫草制剂，尿蛋白等指标有改善。但试验设计和报告存在缺陷，实际效果很难确定，也没有理由把结果直接套用到没有肾病的人身上。",
+    "advice": "若有慢性肾病，不要拿虫草代替正规治疗。准备使用补品前，带上完整配料表，请肾内科医生核对。",
+    "keywords": "虫草 冬虫夏草 虫草粉 中医 养生 滋补 补肾 cordyceps",
+    "refs": [
+      [
+        "Cochrane · 冬虫夏草作为慢性肾病辅助治疗的研究",
+        "https://www.cochrane.org/evidence/CD008353_cordyceps-sinensis-chinese-medicinal-herb-treating-chronic-kidney-disease"
+      ]
+    ]
+  },
+  {
+    "id": "he-shou-wu",
+    "title": "何首乌",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "用何首乌延寿缺少可靠依据。生首乌和制首乌都出现过肝损伤病例，严重时可危及生命。",
+    "evidence": "一篇综述整理了 450 例使用何首乌相关产品后发生肝损伤的病例，涉及生首乌、制首乌和含这种成分的中成药。大多数人停用并治疗后好转，也有人需要肝移植或死亡。病例报告能提示风险，无法计算每位服用者出现问题的概率。",
+    "advice": "不建议为乌发或延寿自行长期服用。服用后如果出现眼白发黄、尿色变深、明显乏力或食欲减退，应停用并尽快就医，带上产品包装。",
+    "keywords": "何首乌 生首乌 制首乌 首乌片 乌发 黑发 中医 中药 肝毒性 Fo-Ti",
+    "refs": [
+      [
+        "循证补充与替代医学 · 何首乌相关肝损伤病例综述",
+        "https://pubmed.ncbi.nlm.nih.gov/25648693/"
+      ]
+    ]
+  },
+  {
+    "id": "goji",
+    "title": "枸杞制剂",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "小型试验发现枸杞制剂能改变血中的抗氧化指标，无法据此推断日常泡水喝能延寿。",
+    "evidence": "研究者请 150 名 65 至 70 岁的健康老人随机食用含枸杞的特定乳制品或安慰剂。90 天后，食用枸杞制剂的人血中玉米黄质和抗氧化能力有所上升。研究关注眼底和血液指标，没有检验寿命变化。",
+    "advice": "喜欢枸杞可以把它当普通食材。若有人用这项试验推销枸杞原浆或胶囊，留意配方、吃法和研究真正测量的结果。",
+    "keywords": "枸杞子 枸杞水 宁夏枸杞 枸杞原浆 养生 中医 抗氧化 明目 goji wolfberry",
+    "refs": [
+      [
+        "Optometry and Vision Science · 枸杞制剂与眼底及血液抗氧化指标",
+        "https://pubmed.ncbi.nlm.nih.gov/21169874/"
+      ]
+    ]
+  },
+  {
+    "id": "ta-65",
+    "title": "端粒酶激活补剂",
+    "category": "药物补剂",
+    "level": "C",
+    "summary": "一项试验发现部分受试者的端粒变长，但这项检测说明不了他们会不会活得更久。",
+    "evidence": "端粒像染色体末端的保护帽。研究人员在一项为期一年的试验中考察 TA-65 补剂，纳入 117 名巨细胞病毒检测阳性的中老年人。较低剂量组的端粒有变长的现象，较高剂量组与安慰剂组的差异却不明显。试验没有验证寿命是否延长。",
+    "advice": "不宜把端粒长度当成寿命倒计时，也不要根据一次检测自行购买或增加补剂。宣传里若写着“逆转衰老”，先看它实际测了什么。",
+    "keywords": "TA-65 TA65 端粒延长 端粒酶激活剂 环黄芪醇 telomerase telomere",
+    "refs": [
+      [
+        "Rejuvenation Research · TA-65 对端粒长度的随机对照试验",
+        "https://pubmed.ncbi.nlm.nih.gov/26950204/"
+      ]
+    ]
+  },
+  {
+    "id": "probiotic-supplements",
+    "title": "益生菌补剂",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "有些益生菌可能帮助减少使用抗生素时的腹泻，但把某种菌当成长寿秘诀缺少依据。",
+    "evidence": "人体研究发现，部分益生菌可能对急性腹泻和抗生素相关腹泻有帮助。不同产品中的菌种、菌株各不相同，作用也可能不同。针对消化道症状的结果不能推广到所有产品，更不能证明每天补菌会活得更久。",
+    "advice": "长期使用的安全资料有限。身体状况较差的人出现严重副作用的风险可能更高，应先咨询医生，不要只按菌的数量选购。",
+    "keywords": "益生菌 肠道菌群 长寿菌 微生态 酸奶 胶囊 probiotics",
+    "refs": [
+      [
+        "美国 NCCIH · 益生菌的作用与安全性",
+        "https://www.nccih.nih.gov/health/tips/things-to-know-about-probiotics"
+      ]
+    ]
+  },
+  {
+    "id": "lithium",
+    "title": "补锂抗衰",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "一些地区的饮用水含锂量与死亡率有关，无法证明个人补锂能延寿。过量摄入还可能中毒。",
+    "evidence": "研究者注意到有些地区自来水含锂较高，当地死亡率较低。但地区之间还有许多差别，难以确认锂是否起了作用。一项小鼠实验也发现，在小鼠能耐受的范围内，部分健康指标略有好转，寿命却没有延长。",
+    "advice": "不要为抗衰老自行补锂。因病使用锂盐的人需要按医嘱监测血锂水平、肾功能和甲状腺功能，切勿自行加量或停药。",
+    "keywords": "锂盐 微量锂 低剂量锂 碳酸锂 乳清酸锂 锂元素 lithium",
+    "refs": [
+      [
+        "Aging Cell · 补锂对小鼠健康和寿命的影响",
+        "https://pubmed.ncbi.nlm.nih.gov/34532960/"
+      ],
+      [
+        "英国 NHS 专业药学服务 · 使用锂盐时的监测与中毒风险",
+        "https://sps.nhs.uk/monitorings/lithium-monitoring/"
+      ]
+    ]
+  },
+  {
+    "id": "berberine",
+    "title": "小檗碱",
+    "category": "药物补剂",
+    "level": "D",
+    "summary": "小檗碱又叫黄连素。有研究报告体重下降，但结果并不一致，也没证实它能延长寿命。",
+    "evidence": "一篇综述汇总了 18 项记录体重的研究，整体上观察到服用小檗碱后体重下降。不过，许多研究存在偏差，不同制剂差别也大。参加者多有糖尿病、脂肪肝等问题，结果很难用来判断健康人长期使用的效果。",
+    "advice": "小檗碱可能引起腹痛、恶心、腹泻或便秘，婴儿及孕期、哺乳期人群尤其应避免自行使用。不要把它当作长期减重或抗衰方案。",
+    "keywords": "小檗碱 黄连素 黄连 盐酸小檗碱 天然减肥药 berberine",
+    "refs": [
+      [
+        "美国 NCCIH · 小檗碱与减重的研究和风险",
+        "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "id": "blood-pressure",
+    "title": "发现并控制高血压",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "长期控制高血压能减少脑卒中、心衰和死亡。即使毫无不适，血压也可能已经升高。",
+    "evidence": "中国农村一项随机试验按村分组，纳入近3.4万名高血压患者。经过3年，接受规范调药与随访的一组，心梗、脑卒中、心衰住院或心血管死亡的合计年发生率为1.62%，常规组为2.40%。干预组全因死亡风险也较低，但低血压更常见。",
+    "advice": "用合适的上臂式血压计，安静坐好后测量，连续几天记录早晚读数。反复偏高或服药后头晕时带记录复诊，别凭一次读数增减药量。",
+    "keywords": "降压 收缩压 舒张压 心梗 中风 hypertension CRHCP",
+    "refs": [
+      [
+        "柳叶刀 · 中国农村高血压控制试验",
+        "https://pubmed.ncbi.nlm.nih.gov/36871573/"
+      ],
+      [
+        "美国心脏协会 · 在家测量血压",
+        "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
+      ]
+    ]
+  },
+  {
+    "id": "ldl-statins",
+    "title": "评估血脂与他汀治疗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "他汀能降低低密度脂蛋白胆固醇，预防心梗和脑卒中。原本风险越高，通常获益越大。",
+    "evidence": "汇总27项随机试验的分析发现，他汀治疗使低密度脂蛋白胆固醇每降低1毫摩尔/升，主要血管事件相对风险平均下降约21%。这包括心梗、脑卒中和冠脉血运重建等，个人能减少多少风险还取决于原来的发病概率。",
+    "advice": "带上血脂报告，和医生一起看年龄、吸烟史、血压、糖尿病和既往心脑血管病。用药后出现明显肌痛，应及时联系医生评估。",
+    "keywords": "降脂 高血脂 坏胆固醇 动脉粥样硬化 LDL-C statin CTT",
+    "refs": [
+      [
+        "柳叶刀 · 他汀降脂的27项随机试验汇总",
+        "https://pubmed.ncbi.nlm.nih.gov/22607822/"
+      ]
+    ]
+  },
+  {
+    "id": "glucose-control",
+    "title": "为糖尿病设定控糖目标",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "新确诊糖尿病时就管理好血糖，有助于减少多年后的并发症。过度降糖也可能带来伤害。",
+    "evidence": "英国UKPDS随机试验结束后又随访10年。新诊断的2型糖尿病患者中，早期用磺脲类或胰岛素强化控糖的一组，微血管并发症相对风险低24%，全因死亡风险低13%。另一项ACCORD试验中，心血管高危患者追求接近正常的血糖，死亡风险反而升高。",
+    "advice": "确诊后根据病程、年龄、心肾状况和低血糖经历，与医生商定糖化血红蛋白目标。反复出现低血糖，需及时复诊调整方案。",
+    "keywords": "糖尿病 血糖 糖化血红蛋白 HbA1c UKPDS ACCORD",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 早期控糖的十年随访",
+        "https://pubmed.ncbi.nlm.nih.gov/18784090/"
+      ],
+      [
+        "新英格兰医学杂志 · 高危患者强化降糖试验",
+        "https://pubmed.ncbi.nlm.nih.gov/18539917/"
+      ]
+    ]
+  },
+  {
+    "id": "atrial-fibrillation",
+    "title": "房颤患者预防脑卒中",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "房颤可能让心脏内形成血栓。即便发作很短、平时没感觉，确诊后也要评估卒中风险。",
+    "evidence": "美国心脏病学会等机构的指南建议，确诊房颤的患者应根据血栓栓塞风险决定是否抗凝。阵发性和持续性房颤都需要评估。抗凝可预防缺血性脑卒中，也会增加出血风险。出血评分有助于找出可改善的危险因素，单凭评分不能决定停药。",
+    "advice": "确诊后带上既往病史和用药清单就诊。机械心脏瓣膜等情况会影响选药。需要抗凝时，不能自行用阿司匹林替代抗凝药。",
+    "keywords": "心房颤动 抗凝剂 中风 血栓 华法林 AF DOAC",
+    "refs": [
+      [
+        "美国心脏病学会 · 房颤诊断与管理指南要点",
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/11/27/19/46/2023-acc-guideline-for-af-gl-af"
+      ]
+    ]
+  },
+  {
+    "id": "aspirin-primary",
+    "title": "警惕自行吃阿司匹林防病",
+    "category": "疾病预防",
+    "level": "D",
+    "summary": "没有心血管病的老年人，为预防首次心梗或脑卒中而常规服阿司匹林，可能增加大出血。",
+    "evidence": "ASPREE随机试验纳入约1.9万名无心血管病的老年人，中位随访4.7年。低剂量阿司匹林组心血管事件未显著减少，每千人年发生大出血8.6次，安慰剂组为6.2次。研究没有回答心梗后预防复发的问题。",
+    "advice": "别为延寿自行开始服用。因心梗、冠脉支架或缺血性脑卒中已经在服药的人，停药前务必与开药医生核实。",
+    "keywords": "阿司匹林 一级预防 抗血小板 大出血 aspirin ASPREE",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 健康老人使用阿司匹林的利弊",
+        "https://pubmed.ncbi.nlm.nih.gov/30221597/"
+      ],
+      [
+        "美国心脏协会 · 阿司匹林与抗血小板治疗",
+        "https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/aspirin-and-heart-disease"
+      ]
+    ]
+  },
+  {
+    "id": "semaglutide-cvd",
+    "title": "司美格鲁肽与心血管风险",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "对已有心血管病且超重或肥胖的特定人群，司美格鲁肽能减少心梗等严重事件。",
+    "evidence": "SELECT随机试验纳入约1.76万名年满45岁、已有心血管病、体重指数至少为27且无糖尿病的人。平均随访约40个月，心血管死亡、非致死性心梗或脑卒中的合计发生比例为6.5%，安慰剂组为8.0%。该结果不能直接推及健康人。",
+    "advice": "由医生结合心血管病史、体重和禁忌证判断是否适用。试验中用药组因不良反应停药的人更多，切勿为抗衰老自行注射。",
+    "keywords": "GLP-1 GLP1 司美格鲁肽 减重 肥胖 semaglutide SELECT",
+    "refs": [
+      [
+        "新英格兰医学杂志 · SELECT心血管结局试验",
+        "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+      ],
+      [
+        "美国食品药品管理局 · 司美格鲁肽心血管适应证",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-reduce-risk-serious-heart-problems-specifically-adults-obesity-or"
+      ]
+    ]
+  },
+  {
+    "id": "kidney-protection",
+    "title": "延缓慢性肾病进展",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "肾功能下降且尿白蛋白升高的人，即使没有糖尿病，也可能从特定的护肾药物中获益。",
+    "evidence": "DAPA-CKD随机试验纳入4304名肾功能下降并有明显白蛋白尿的慢性肾病患者。中位随访2.4年，达格列净组有9.2%出现肾小球滤过率持续降低至少一半、终末期肾病或因心血管及肾脏疾病死亡，安慰剂组为14.5%。这组数字不能单独解释为死亡率。",
+    "advice": "确诊慢性肾病后，请医生结合估算肾小球滤过率和尿白蛋白肌酐比值，评估是否适合使用这类药。健康人缺乏预防性用药依据。",
+    "keywords": "肾功能 肾衰竭 蛋白尿 SGLT2 达格列净 eGFR UACR CKD",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 达格列净治疗慢性肾病试验",
+        "https://pubmed.ncbi.nlm.nih.gov/32970396/"
+      ]
+    ]
+  },
+  {
+    "id": "cardiac-rehab",
+    "title": "心梗后参加心脏康复",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "冠心病患者参加循序渐进的心脏康复，可以减少再次心梗的风险，也可能减少住院。",
+    "evidence": "Cochrane系统综述比较了有计划的运动康复和没有这类训练的常规照护。冠心病患者在康复后6到12个月内较少发生心梗，住院风险也可能降低。同期全因死亡风险的估计仍有不确定性，不能由此推断每个人能延长多少寿命。",
+    "advice": "心梗或冠脉治疗出院前，问清何时可参加心脏康复。让康复团队评估运动强度和需要暂停的症状，别自行突然加大训练量。",
+    "keywords": "冠心病 心脏康复 运动处方 心肌梗死 冠脉支架 cardiac rehabilitation",
+    "refs": [
+      [
+        "Cochrane · 运动康复对冠心病的影响",
+        "https://www.cochrane.org/evidence/CD001800_exercise-based-rehabilitation-effective-ongoing-management-coronary-heart-disease"
+      ]
+    ]
+  },
+  {
+    "id": "sleep-apnea",
+    "title": "识别阻塞性睡眠呼吸暂停",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "打鼾伴反复憋醒、白天犯困值得就诊。治疗可改善困倦和生活质量，延寿效果仍不确定。",
+    "evidence": "SAVE随机试验纳入2717名有心脑血管病且有中重度阻塞性睡眠呼吸暂停的成年人。使用呼吸机持续向气道送气后，鼾声和日间困倦减轻，生活质量改善。受试者每晚平均使用3.3小时，主要心血管事件没有显著减少。",
+    "advice": "请家人留意睡眠中是否有反复呼吸停顿。到睡眠或呼吸门诊评估是否需要监测，白天明显嗜睡时应避免驾驶。",
+    "keywords": "睡眠呼吸暂停 呼吸机 打呼噜 鼾症 OSA CPAP",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 睡眠呼吸暂停与心血管事件",
+        "https://pubmed.ncbi.nlm.nih.gov/27571048/"
+      ],
+      [
+        "欧洲呼吸学会等 · 成人持续气道正压通气指南",
+        "https://pubmed.ncbi.nlm.nih.gov/42860272/"
+      ],
+      [
+        "美国国家心肺血液研究所 · 睡眠呼吸暂停的症状",
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
+      ]
+    ]
+  },
+  {
+    "id": "flu-vaccine",
+    "title": "每年接种流感疫苗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "老年人、孕妇和慢性病患者更容易因流感出现重症。每年接种可降低严重并发症风险。",
+    "evidence": "世界卫生组织建议每年接种季节性流感疫苗，因为接种产生的免疫力会随时间减弱。老年人接种后仍有可能感染，但发病后往往较轻，发生并发症和死亡的机会也较低。其他呼吸道病毒也会引起类似症状，流感疫苗无法一并预防。",
+    "advice": "在本地流感季来临前，了解当季疫苗接种安排。孕妇、免疫功能受损者和有过严重过敏的人，请接种人员先核对适合的疫苗类型。",
+    "keywords": "季节性流感 流行性感冒 甲流 乙流 influenza flu vaccine",
+    "refs": [
+      [
+        "世界卫生组织 · 季节性流感",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/influenza-%28seasonal%29"
+      ]
+    ]
+  },
+  {
+    "id": "pneumococcal-vaccine",
+    "title": "接种肺炎球菌疫苗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "肺炎球菌疫苗可预防部分肺炎和侵袭性感染。具体保护范围取决于疫苗覆盖的细菌类型。",
+    "evidence": "一项纳入约8.4万名65岁及以上成人的随机试验，评估了13价肺炎球菌结合疫苗。按方案完成试验者中，疫苗所覆盖菌型引起的首次社区获得性肺炎，接种组的相对风险低约46%。把所有病因的肺炎算在一起，差异未达到统计学显著。",
+    "advice": "带上以往接种记录，按年龄、慢性病情况和当地可用的疫苗咨询接种门诊。不同产品的适用年龄和接种间隔可能不同。",
+    "keywords": "肺炎链球菌 肺炎球菌 成人疫苗 PCV13 PPSV23 CAPiTA",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 肺炎球菌结合疫苗成人试验",
+        "https://pubmed.ncbi.nlm.nih.gov/25785969/"
+      ]
+    ]
+  },
+  {
+    "id": "shingles-vaccine",
+    "title": "预防带状疱疹和神经痛",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "带状疱疹消退后，神经痛仍可能持续。重组疫苗能显著降低老年人患病和遗留疼痛的风险。",
+    "evidence": "ZOE-70随机试验纳入约1.39万名70岁及以上成年人。与安慰剂相比，重组疫苗预防带状疱疹的保护效力约为90%。合并两项试验中该年龄段的数据，预防带状疱疹后神经痛的保护效力约为89%。这些试验主要回答能否减少患病和疼痛。",
+    "advice": "中老年人可咨询当地接种门诊。以前得过带状疱疹也可以讨论接种，急性发作时应先就诊治疗，等症状消退后再安排。",
+    "keywords": "带状疱疹 缠腰龙 蛇缠腰 神经痛 shingles herpes zoster",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 70岁及以上人群带状疱疹疫苗试验",
+        "https://pubmed.ncbi.nlm.nih.gov/27626517/"
+      ],
+      [
+        "美国疾控中心 · 带状疱疹疫苗接种",
+        "https://www.cdc.gov/shingles/vaccines/index.html"
+      ]
+    ]
+  },
+  {
+    "id": "hpv-vaccine",
+    "title": "接种HPV疫苗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "在接触人乳头瘤病毒之前接种疫苗，能有效预防宫颈癌。接种后到适龄阶段仍需筛查。",
+    "evidence": "瑞典一项登记研究追踪了约167万名女孩和女性。与未接种者相比，17岁前接种四价HPV疫苗者的浸润性宫颈癌发生率在校正多项因素后低约88%。观察研究可能受人群差异影响。世界卫生组织优先推荐9至14岁女孩接种。",
+    "advice": "中国已将HPV疫苗纳入国家免疫规划，符合条件的满13周岁女孩可免费接种。其他年龄段可咨询当地门诊。疫苗无法清除已有感染。",
+    "keywords": "人乳头瘤病毒 人乳头状瘤病毒 宫颈癌 二价 四价 九价 HPV vaccine",
+    "refs": [
+      [
+        "国家疾控局等 · HPV疫苗纳入国家免疫规划",
+        "https://app.www.gov.cn/govdata/gov/202510/30/539322/article.html"
+      ],
+      [
+        "新英格兰医学杂志 · 瑞典HPV接种与宫颈癌风险研究",
+        "https://pubmed.ncbi.nlm.nih.gov/32997908/"
+      ],
+      [
+        "世界卫生组织 · 人乳头瘤病毒与癌症",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer/"
+      ]
+    ]
+  },
+  {
+    "id": "hepatitis-b-vaccine",
+    "title": "及时接种乙肝疫苗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "婴儿感染乙肝后更容易发展为慢性感染。出生后及时接种第一针，是预防肝病的重要一步。",
+    "evidence": "世界卫生组织指出，婴幼儿时期感染乙肝病毒后，发展为慢性感染的比例远高于成年后感染。慢性乙肝可在多年后导致肝硬化和肝癌。接种疫苗能有效预防感染，保护的关键是及时接种首剂并按计划完成后续各剂。",
+    "advice": "给新生儿尽早安排首剂，最好在出生后24小时内。孕妇应接受乙肝筛查，若结果阳性，请产科提前安排母婴阻断措施。",
+    "keywords": "乙型肝炎 疫苗 母婴传播 新生儿 HBV hepatitis B vaccine",
+    "refs": [
+      [
+        "世界卫生组织 · 乙型肝炎的预防与检测",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/hepatitis-b"
+      ]
+    ]
+  },
+  {
+    "id": "hepatitis-b-care",
+    "title": "慢性乙肝定期评估与治疗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "乙肝感染后长期没有症状，肝脏也可能受损。符合条件的人接受抗病毒治疗，可降低肝癌风险。",
+    "evidence": "世界卫生组织建议在乙肝流行程度较高的地区向成年人提供乙肝表面抗原检测，感染者的伴侣和家人也应接受检测。慢性乙肝患者接受适当抗病毒治疗，可延缓肝硬化进展、减少肝癌并延长生存期。部分患者需要长期用药。",
+    "advice": "若乙肝表面抗原阳性，请到肝病或感染门诊评估病毒水平和肝脏损伤，商定复查安排。即使没有症状，也别自行停用抗病毒药。",
+    "keywords": "慢性乙型肝炎 肝硬化 肝癌 HBV HBsAg 乙肝表面抗原",
+    "refs": [
+      [
+        "世界卫生组织 · 慢性乙型肝炎的诊断和治疗",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/hepatitis-b"
+      ]
+    ]
+  },
+  {
+    "id": "hepatitis-c-care",
+    "title": "查清丙肝抗体阳性的原因",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "丙肝抗体阳性后，还需检查病毒核酸。当前仍有感染的人，多数可通过口服抗病毒药治愈。",
+    "evidence": "世界卫生组织指出，部分感染者会自行清除丙肝病毒，之后抗体仍可呈阳性。核酸检测可帮助确认体内是否仍有病毒。直接抗病毒药物能治愈95%以上的丙肝感染者，早发现、早治疗有助于避免肝硬化和严重肝损伤。",
+    "advice": "如果曾接受未经筛查的输血、共用过注射器，或检查发现丙肝抗体阳性，咨询感染科如何检测和随访。治愈后仍要防范再次感染。",
+    "keywords": "丙型肝炎 丙肝 HCV RNA DAA 肝硬化 抗体阳性",
+    "refs": [
+      [
+        "世界卫生组织 · 丙型肝炎的检测和治疗",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/hepatitis-c"
+      ]
+    ]
+  },
+  {
+    "id": "hiv-early-treatment",
+    "title": "HIV确诊后尽早治疗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "确诊HIV感染时，即使还没有症状、免疫功能较好，尽早治疗也能减少严重疾病。",
+    "evidence": "START随机试验纳入4685名免疫细胞CD4计数较高的HIV感染者，平均随访3年。立即治疗组发生严重艾滋病相关疾病、其他严重疾病或死亡的合计比例为1.8%，推迟治疗组为4.1%。这项比较针对确诊感染者。",
+    "advice": "如果担心可能接触了HIV，尽快到疾控机构或正规医院咨询检测和预防。确诊后及时转入感染专科，按计划治疗并复查。",
+    "keywords": "艾滋病 艾滋病毒 人类免疫缺陷病毒 HIV ART START 抗病毒",
+    "refs": [
+      [
+        "新英格兰医学杂志 · 无症状HIV感染者早期治疗试验",
+        "https://pubmed.ncbi.nlm.nih.gov/26192873/"
+      ],
+      [
+        "世界卫生组织 · 艾滋病毒与艾滋病",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/hiv-aids/"
+      ]
+    ]
+  },
+  {
+    "id": "h-pylori",
+    "title": "根除幽门螺杆菌并复查",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "对已感染的人，根除幽门螺杆菌有助于降低胃癌风险。治疗结束后应确认是否清除成功。",
+    "evidence": "山东临朐是胃癌高发地区。当地一项随机试验随访了约22年，接受幽门螺杆菌治疗的感染者，胃癌发病和胃癌死亡风险都低于安慰剂组。不同地区居民原有的胃癌风险不同，治疗后仍可能患胃癌。",
+    "advice": "确认感染后由医生选择治疗方案，避免自行搭配抗生素。疗程结束至少4周后，按医嘱用呼气试验或粪便抗原等方法确认是否根除。",
+    "keywords": "幽门螺旋杆菌 幽门螺杆菌 胃癌 根除 呼气试验 HP H. pylori",
+    "refs": [
+      [
+        "英国医学杂志 · 山东临朐胃癌预防试验长期随访",
+        "https://pubmed.ncbi.nlm.nih.gov/31511230/"
+      ],
+      [
+        "美国胃肠病学会 · 幽门螺杆菌治疗指南要点",
+        "https://mediacdn.gi.org/giorgcdn/wp-content/uploads/2025/01/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "lung-screening",
+    "title": "高危人群做低剂量肺部CT",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "对肺癌高风险人群，定期低剂量螺旋CT能降低肺癌死亡风险。查出肺结节也可能是良性病变。",
+    "evidence": "美国国家肺癌筛查试验将约5.3万名高危者随机分组。连续3年每年筛查一次，低剂量CT组的肺癌死亡率较胸部X线组低20%。很多筛查异常最终排除了肺癌。普通低风险人群做同样检查，获益与风险的平衡可能不同。",
+    "advice": "中国方案一般面向50至74岁高风险人群。带上吸烟量、烟龄、二手烟和职业接触史、慢阻肺及近亲肺癌史，评估是否需要每年筛查。",
+    "keywords": "低剂量螺旋CT 肺癌筛查 肺结节 吸烟 LDCT NLST",
+    "refs": [
+      [
+        "国家卫生健康委 · 肺癌筛查与早诊早治方案",
+        "https://www.ghx.gov.cn/ghx/zwgk/bmxzxx/bm/ghxwsjkj/fdzdgknr/ylws/art/2024/art_6cf49eef7ace496296a64dec82a051d6.html"
+      ],
+      [
+        "新英格兰医学杂志 · 美国国家肺癌筛查试验",
+        "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+      ]
+    ]
+  },
+  {
+    "id": "colorectal-screening",
+    "title": "筛查结直肠癌",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "粪便潜血检查便于在家取样，结肠镜可以发现癌前病变。筛查有异常时，后续检查同样重要。",
+    "evidence": "美国明尼苏达一项随机试验纳入约4.7万名50至80岁居民。随访30年后，与常规照护组相比，每年或每两年做一次粪便潜血筛查的两组，结直肠癌死亡相对风险分别低32%和22%。研究未发现全因死亡率下降。",
+    "advice": "中国方案建议散发性结直肠癌高风险人群一般在40至74岁筛查，家族史可能使起始时间提前。粪便潜血阳性应及时就诊安排结肠镜。",
+    "keywords": "大肠癌 肠癌 便潜血 粪便隐血 肠镜 腺瘤 息肉 FIT FOBT",
+    "refs": [
+      [
+        "国家卫生健康委 · 结直肠癌筛查与早诊早治方案",
+        "https://www.ghx.gov.cn/ghx/zwgk/bmxzxx/bm/ghxwsjkj/fdzdgknr/ylws/art/2024/art_6cf49eef7ace496296a64dec82a051d6.html"
+      ],
+      [
+        "新英格兰医学杂志 · 结直肠癌筛查30年随访",
+        "https://pubmed.ncbi.nlm.nih.gov/24047060/"
+      ],
+      [
+        "美国国家癌症研究所 · 潜血阳性后为什么要做肠镜",
+        "https://www.cancer.gov/news-events/cancer-currents-blog/2022/positive-fit-stool-test-colonoscopy"
+      ]
+    ]
+  },
+  {
+    "id": "cervical-screening",
+    "title": "定期筛查宫颈癌",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "宫颈癌前病变通常没有症状。按期筛查，发现异常后完成复查与治疗，可以预防一部分宫颈癌。",
+    "evidence": "印度一项按村落分组的随机试验纳入约13万名30至59岁女性。一次HPV筛查并对异常者进一步检查和治疗后，筛查组有34人死于宫颈癌，对照组为64人。试验显示筛查有价值，具体复查间隔仍取决于检测方法和既往结果。",
+    "advice": "中国宫颈癌筛查工作方案服务对象为35至64岁女性。HPV阳性不代表患癌，应按具体分型、细胞学结果和医生建议安排复查或阴道镜。",
+    "keywords": "宫颈癌 子宫颈癌 HPV检测 高危型 细胞学 TCT 阴道镜 两癌筛查",
+    "refs": [
+      [
+        "国家卫生健康委 · 宫颈癌筛查工作方案",
+        "https://www.nhc.gov.cn/fys/c100078/202201/e4209b0a6e604f6aba3e793d8eddebf3/files/1733998298755_31891.pdf"
+      ],
+      [
+        "新英格兰医学杂志 · 印度宫颈癌筛查随机试验",
+        "https://pubmed.ncbi.nlm.nih.gov/19339719/"
+      ]
+    ]
+  },
+  {
+    "id": "breast-screening",
+    "title": "按风险筛查乳腺癌",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "乳腺筛查有助于减少乳腺癌死亡，也会出现误报和额外检查。适合的方式因年龄和风险而异。",
+    "evidence": "美国预防服务工作组汇总试验后认为，适龄女性接受乳腺X线筛查可降低乳腺癌死亡风险，但存在假阳性和过度诊断。中国乳腺癌筛查工作方案面向35至64岁女性，先做乳腺体检和彩超，部分人再做乳腺X线检查。不同筛查流程的证据不能直接互换。",
+    "advice": "咨询当地筛查项目并说明家族史。如果已经摸到新肿块或出现异常乳头溢液，应直接就医检查，别等下一轮筛查。",
+    "keywords": "乳腺癌 乳腺彩超 钼靶 乳腺X线 mammography 两癌筛查",
+    "refs": [
+      [
+        "国家卫生健康委 · 乳腺癌筛查工作方案",
+        "https://www.nhc.gov.cn/fys/c100078/202201/e4209b0a6e604f6aba3e793d8eddebf3/files/1733998298635_97783.pdf"
+      ],
+      [
+        "美国预防服务工作组 · 乳腺癌筛查建议",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+      ]
+    ]
+  },
+  {
+    "id": "aortic-aneurysm",
+    "title": "评估腹主动脉瘤筛查",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "有吸烟史的老年男性，可和医生讨论做一次腹部超声，排查破裂后可能危及生命的腹主动脉瘤。",
+    "evidence": "四项随机筛查试验汇总了约12.5万名男性的数据。获邀接受超声筛查的人随访12至15年后，因腹主动脉瘤死亡的人更少，全因死亡率差异未达到统计学显著。女性研究数据较少，难以照搬男性的结果。",
+    "advice": "美国指南建议65至75岁有吸烟史的男性做一次超声筛查。可结合当地指南及家族史咨询医生，查出小动脉瘤后按大小评估复查计划。",
+    "keywords": "腹主动脉瘤 腹部超声 B超 吸烟者 血管外科 AAA",
+    "refs": [
+      [
+        "美国预防服务工作组 · 腹主动脉瘤筛查建议",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/document/ClinicalSummaryFinal/abdominal-aortic-aneurysm-screening"
+      ],
+      [
+        "美国预防服务工作组 · 腹主动脉瘤筛查系统综述",
+        "https://www.uspreventiveservicestaskforce.org/home/getfilebytoken/XAaYbGVD_xRoMfQ-huJkJq"
+      ]
+    ]
+  },
+  {
+    "id": "osteoporosis-screening",
+    "title": "骨密度检查与骨折预防",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "骨质疏松常常到骨折才被发现。提前识别高风险人群，有机会减少髋部和脊柱骨折。",
+    "evidence": "美国预防服务工作组建议65岁及以上女性筛查骨质疏松，未满65岁的绝经后女性先评估风险，高风险者也应接受骨密度检查。筛查的收益来自发现后进一步评估和必要的治疗。目前对无症状男性普遍筛查的利弊仍缺少充分证据。",
+    "advice": "若有轻微摔倒就骨折的经历或长期使用糖皮质激素，应主动就诊。询问是否需要双能X线骨密度检查，以及骨折风险如何影响治疗选择。",
+    "keywords": "骨折 骨质疏松 骨密度 绝经 DXA DEXA FRAX",
+    "refs": [
+      [
+        "美国预防服务工作组 · 筛查骨质疏松以预防骨折",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
+      ]
+    ]
+  },
+  {
+    "id": "fall-prevention",
+    "title": "通过平衡训练预防跌倒",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "老年人练习平衡和起身等日常动作，有助于减少跌倒次数，有助于维持独立生活能力。",
+    "evidence": "Cochrane系统综述汇总了59项报告跌倒发生率的试验，涉及约1.3万名在社区生活的老年人。参加运动训练的组，单位时间内跌倒次数平均少23%。平衡和日常动作训练的证据较充分，单纯散步的防跌效果仍不确定。",
+    "advice": "从有牢固支撑的坐站练习开始，必要时请人陪同。近期反复跌倒、站起时头晕或步态不稳，应先让医生或康复人员评估。",
+    "keywords": "防跌倒 老年人 平衡训练 下肢力量 老人摔跤 falls prevention",
+    "refs": [
+      [
+        "Cochrane · 社区老年人运动防跌倒综述",
+        "https://www.cochrane.org/evidence/CD012424_exercise-preventing-falls-older-people-living-community"
+      ]
+    ]
+  },
+  {
+    "id": "seat-belts",
+    "title": "系好安全带并使用儿童座椅",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "每次乘车都要系安全带，后排也一样。婴幼儿需要与身高、体重相匹配的安全座椅。",
+    "evidence": "世界卫生组织汇总的道路安全资料显示，系好安全带可让车内乘员在碰撞中的死亡风险最多降低约一半。适当的儿童约束装置还能显著降低婴儿死亡风险。这些数字来自交通事故资料，实际保护程度取决于碰撞情形和使用方法。",
+    "advice": "上车先确认所有人都已系好安全带，再启动车辆。按说明固定儿童安全座椅并扣好约束带，避免让大人抱着孩子乘车。",
+    "keywords": "道路安全 交通事故 安全带 儿童安全座椅 后排 seat belt",
+    "refs": [
+      [
+        "世界卫生组织 · 道路交通伤害",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/road-traffic-injuries"
+      ]
+    ]
+  },
+  {
+    "id": "motorcycle-helmet",
+    "title": "骑乘摩托车戴好头盔",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "摩托车发生碰撞时，头盔能显著减少头部受伤和死亡。驾驶员和乘客都需要正确佩戴。",
+    "evidence": "Cochrane汇总摩托车碰撞事故中的观察研究，估计戴头盔者的死亡风险低约42%，头部受伤风险低约69%。事故情况和骑行习惯会影响估计值，这些研究也不足以比较所有头盔款式的优劣。",
+    "advice": "选符合当地安全标准、尺寸合适的摩托车头盔，出发前扣紧下颌带。头盔无法消除碰撞危险，仍需控速并避免酒后驾驶。",
+    "keywords": "摩托车头盔 骑行 事故 颅脑损伤 交通安全 motorcycle helmet",
+    "refs": [
+      [
+        "Cochrane · 摩托车头盔与头部损伤和死亡",
+        "https://www.cochrane.org/evidence/CD004333_helmets-are-shown-reduce-motorcyclist-head-injury-and-death"
+      ],
+      [
+        "世界卫生组织 · 道路交通伤害",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/road-traffic-injuries"
+      ]
+    ]
+  },
+  {
+    "id": "driving-attention",
+    "title": "避免酒驾和分心驾驶",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "酒精和手机都会影响驾驶反应。开车时接免提电话依然会分心，哪怕只喝少量酒也应避免驾驶。",
+    "evidence": "世界卫生组织汇总道路安全研究发现，开车时使用手机的驾驶员发生碰撞的可能性约为未使用者的4倍。免提通话仍会占用注意力。血液中酒精浓度很低时，事故风险已开始增加。研究中的群体估计无法预测某一趟行程的风险。",
+    "advice": "出发前设好导航，手机切到驾驶免打扰模式。需要回消息时先在安全地点停车。喝酒前就安排好代驾或其他返程方式。",
+    "keywords": "酒驾 醉驾 手机 分心 车祸 道路安全 交通事故 distracted driving",
+    "refs": [
+      [
+        "世界卫生组织 · 道路交通伤害",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/road-traffic-injuries"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "hearing",
+    "title": "保护听力与助听",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "听清谈话有助于维持日常交流。助听器能帮部分人改善听力困难，能否预防认知下降还要分人群。",
+    "evidence": "世界卫生组织建议及早处理听力损失。美国一项随机试验纳入 977 名听力受损的老年人。三年后，接受听力咨询、配备助听器的人和接受健康教育的人，整体认知变化没有明显差别。原本认知下降风险较高的一组可能受益。",
+    "advice": "调低耳机音量，在演唱会等嘈杂场所戴好防噪耳塞。如果常常听不清对话、需要别人重复，可去耳鼻喉科做听力评估。",
+    "keywords": "听力检查 听不清 耳聋 耳背 助听器 耳机 噪音 痴呆 hearing aids ACHIEVE",
+    "refs": [
+      [
+        "世界卫生组织 · 耳聋和听力损失",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+      ],
+      [
+        "世界卫生组织 · 如何安全聆听",
+        "https://www.who.int/zh/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+      ],
+      [
+        "柳叶刀 · ACHIEVE 助听干预与认知能力试验",
+        "https://pubmed.ncbi.nlm.nih.gov/37478886/"
+      ]
+    ]
+  },
+  {
+    "id": "vision",
+    "title": "及时矫正视力",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "看不清台阶、路牌或药品标签会影响独立生活。先查明原因，有些视力问题可以矫正或治疗。",
+    "evidence": "世界卫生组织指出，老年人视力受损时，走路更困难，跌倒和骨折的风险也更高。近视等屈光问题通常可用眼镜矫正，白内障可评估是否需要手术。即使视力难以恢复，低视力康复也能帮助人们适应日常生活。",
+    "advice": "发现阅读或出行时越来越看不清，及时到眼科检查，别只当作老花。若一只眼或双眼突然看不见，应马上去急诊。",
+    "keywords": "视力 视力下降 眼睛 眼镜 验光 老花眼 白内障 近视 眼科 低视力 vision cataract",
+    "refs": [
+      [
+        "世界卫生组织 · 视力损害和盲症",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment"
+      ],
+      [
+        "英国国家医疗服务体系 · 视力下降与紧急情况",
+        "https://www.nhs.uk/conditions/vision-loss/"
+      ]
+    ]
+  },
+  {
+    "id": "oral-care",
+    "title": "护牙与牙龈护理",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "用含氟牙膏刷牙，清洁牙缝，有助于减少龋齿、保护牙龈。把牙齿留住，吃东西也更方便。",
+    "evidence": "世界卫生组织指出，严重龋齿和牙周病是失去牙齿的主要原因。口腔疾病和心血管病有吸烟等共同的风险因素。Cochrane 的研究综述发现，目前还缺少可靠证据证明治疗牙周炎能预防心血管病。",
+    "advice": "每天用含氟牙膏刷两次牙，每次约两分钟。牙刷难刷到的牙缝，可用牙线或大小合适的牙缝刷清洁，请牙医示范用法。",
+    "keywords": "口腔健康 刷牙 牙龈 牙齿 牙线 含氟牙膏 牙周炎 牙周病 龋齿 蛀牙 oral hygiene periodontal",
+    "refs": [
+      [
+        "世界卫生组织 · 口腔卫生",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/oral-health"
+      ],
+      [
+        "英国国家医疗服务体系 · 刷牙及清洁牙缝",
+        "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+      ],
+      [
+        "Cochrane · 治疗牙周炎能预防心血管病吗",
+        "https://www.cochrane.org/evidence/CD009197_treating-chronic-gum-inflammation-periodontitis-prevent-heart-and-blood-vessel-cardiovascular"
+      ]
+    ]
+  },
+  {
+    "id": "depression-care",
+    "title": "为抑郁寻求治疗",
+    "category": "疾病预防",
+    "level": "A",
+    "summary": "总是提不起劲、对平时喜欢的事失去兴趣，值得认真对待。抑郁症有有效的治疗方法。",
+    "evidence": "世界卫生组织指出，抑郁发作时，情绪低落或失去兴趣常在一天的大部分时间出现，几乎每天如此，持续至少两周，还可能影响睡眠、精力和工作。心理治疗能帮助缓解症状，中重度患者也可在医生指导下结合药物治疗。",
+    "advice": "如果状态持续低落或已影响生活，可向信任的人说说，预约精神心理科或全科医生评估。情况严重时请尽快就医，无须等满两周。",
+    "keywords": "抑郁症 抑郁障碍 情绪低落 心理支持 心理咨询 心理治疗 精神健康 抗抑郁药 depression therapy",
+    "refs": [
+      [
+        "世界卫生组织 · 抑郁症的症状与治疗",
+        "https://www.who.int/zh/news-room/fact-sheets/detail/depression"
+      ]
+    ]
+  },
+  {
+    "id": "gardening",
+    "title": "园艺与种菜",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "照料一块菜地能给生活添些活动，也可能帮助缓解压力。社区园艺的试验提供了一些线索。",
+    "evidence": "美国一项随机试验把 291 名想参加社区园艺的成年人分成两组，一组获得菜地，另一组继续等待。到收获季，种菜组的压力和焦虑评分下降更多。两组的腰围和体重指数变化没有明显差异，研究也没有跟踪寿命。",
+    "advice": "有条件可以试试社区菜园，或从阳台上一盆香草开始。按体力安排浇水、松土和休息，弯腰吃力时可把花盆放高些。",
+    "keywords": "园艺 种花 种菜 社区花园 菜园 减压 焦虑 gardening CAPS",
+    "refs": [
+      [
+        "柳叶刀星球健康 · 社区园艺随机对照试验",
+        "https://pubmed.ncbi.nlm.nih.gov/36608945/"
+      ]
+    ]
+  },
+  {
+    "id": "dancing",
+    "title": "跳舞",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "跟着音乐学步子，能练习移动和转身。研究发现，跳舞可能帮助老年人改善身体活动能力。",
+    "evidence": "一项综述纳入 24 项研究，涉及 1112 名健康老年人。参加舞蹈活动的人在身体功能测试中的表现总体有所改善。但结果积极的研究可能更容易发表，证据的确定性偏低，也无法推算跳舞能让人多活多久。",
+    "advice": "选自己喜欢的音乐，从缓慢、简单的步伐开始。留出平整防滑的空间。如果站立不稳，先请专业人员帮忙选择适合的动作。",
+    "keywords": "舞蹈 广场舞 交谊舞 跳舞 舞步 平衡 协调 运动 dancing dance",
+    "refs": [
+      [
+        "JAMDA · 舞蹈与老年人身体功能的研究综述",
+        "https://pubmed.ncbi.nlm.nih.gov/41833327/"
+      ]
+    ]
+  },
+  {
+    "id": "pets",
+    "title": "养宠物",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "宠物能带来陪伴，遛狗也是出门活动的机会。是否养宠物，还要看自己能否长期照料它。",
+    "evidence": "美国心脏协会指出，经常遛狗的主人往往活动更多。一项汇总 12 项研究、近 49 万人数据的分析发现，考虑年龄等因素后，养宠物与不养宠物者的总体死亡风险没有明显差别。不能据此承诺养宠物能延寿。",
+    "advice": "已有宠物时，可以把安全遛狗安排进日常。打算领养前，先想好时间、费用和生病时的照护安排，别单为延寿而养。",
+    "keywords": "宠物 猫 狗 养猫 养狗 遛狗 人与动物 陪伴 pet ownership dog walking",
+    "refs": [
+      [
+        "PLOS ONE · 养宠物与心血管病及死亡风险",
+        "https://pubmed.ncbi.nlm.nih.gov/31050670/"
+      ],
+      [
+        "美国心脏协会 · 饲养宠物与心血管健康",
+        "https://professional.heart.org/en/science-news/pet-ownership-and-cardiovascular-risk/top-things-to-know"
+      ]
+    ]
+  },
+  {
+    "id": "volunteering",
+    "title": "参与志愿服务",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "给别人帮忙，也给自己一个定期出门和见人的机会。做志愿服务的人往往报告更高的生活满意度。",
+    "evidence": "综合多项长期跟踪研究，志愿者的生活满意度往往更高，有些研究还发现死亡风险较低。身体状况好、时间充裕的人可能更容易报名，实验研究也未能稳定重现这些好处。不同任务带来的负担还需要进一步研究。",
+    "advice": "先从时间短、内容明确的活动试起，例如社区阅读或图书整理。如果开始影响睡眠、身体或家庭安排，可以调整频率或暂停。",
+    "keywords": "志愿者 志愿服务 社区 互助 义工 公益 社交 生活满意度 volunteering",
+    "refs": [
+      [
+        "BMC 公共卫生 · 志愿服务与健康和生存的系统综述",
+        "https://pubmed.ncbi.nlm.nih.gov/23968220/"
+      ],
+      [
+        "The Gerontologist · 老年人做志愿服务的益处与负担",
+        "https://pubmed.ncbi.nlm.nih.gov/41950400/"
+      ]
+    ]
+  },
+  {
+    "id": "napping",
+    "title": "午睡",
+    "category": "生活习惯",
+    "level": "B",
+    "summary": "午后短睡可能让人更清醒。若晚上总是难以入睡，白天睡得太久或太晚可能让问题加重。",
+    "evidence": "一项汇总 44 项跟踪研究的分析发现，习惯长时间午睡的人总体死亡风险较高，短于半小时的午睡没有显示同样的关联。夜间睡不好或原有疾病也会让人白天犯困，不能断定午睡本身导致了这些风险。",
+    "advice": "需要午睡时，可选午后较早的时段，试着睡 20 分钟。若突然比以往更需要补觉，或早晨睡醒仍困得厉害，建议就医查明原因。",
+    "keywords": "午休 打盹 小睡 白天犯困 嗜睡 睡眠 nap napping siesta",
+    "refs": [
+      [
+        "梅奥诊所 · 成年人如何安排午睡",
+        "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/napping/art-20048319"
+      ],
+      [
+        "睡眠医学评论 · 午睡时长与健康的队列研究综述",
+        "https://pubmed.ncbi.nlm.nih.gov/39153335/"
+      ]
+    ]
+  },
+  {
+    "id": "hydration",
+    "title": "日常补水",
+    "category": "饮食营养",
+    "level": "A",
+    "summary": "喝够水有助预防脱水。天气、运动量和饮食都会影响补水需求，不必人人照搬每天八杯水。",
+    "evidence": "美国疾控中心指出，水分不足会影响思考和身体散热。除了直接喝水，其他饮品和含水量高的水果、蔬菜也会提供水分。年龄、活动量和身体状况不同，需要的量也不同。没有依据把固定杯数当成长寿标准。",
+    "advice": "随手备杯水，天热或活动量大时留意补水。如果正在做血液透析，或医生要求限制液体摄入，请按医疗团队给出的量安排。",
+    "keywords": "水 喝水 饮水 补水 八杯水 水分 脱水 液体 透析 hydration water",
+    "refs": [
+      [
+        "美国疾控中心 · 饮水与健康",
+        "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html"
+      ],
+      [
+        "美国国家肾脏基金会 · 血液透析期间的饮食与饮水",
+        "https://www.kidney.org/kidney-topics/hemodialysis-and-your-diet"
+      ]
+    ]
+  }
+]
