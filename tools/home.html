@@ -1,0 +1,33 @@
+<main id="landing">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap heroInner">
+      <div class="titleLine"><h1 id="headline">长生方法图鉴</h1><span class="seal">循证</span></div>
+      <p>从日常习惯到前沿科技，<br>读懂 <b id="total">{{total}}</b> 种延寿方法的科学证据。</p>
+      <form id="searchForm" role="search">
+        <i data-icon="search"></i>
+        <input id="search" name="q" type="search" aria-label="搜索方法、成分或关键词" placeholder="搜索方法、成分或关键词…" autocomplete="off">
+        <button type="button" id="clear" hidden aria-label="清空搜索"><i data-icon="close"></i></button>
+        <button class="go">搜索</button>
+      </form>
+      <div class="hot"><span>热门搜索</span><button>间歇性禁食</button><button>NMN</button><button>睡眠</button><button>雷帕霉素</button></div>
+    </div>
+  </section>
+  <section class="wrap library" id="catalog" aria-label="图鉴内容" tabindex="-1">
+    <div class="filters">
+      <div id="cats" role="group" aria-label="方法分类"></div>
+      <div class="tools">
+        <label class="selectBox"><i data-icon="filter"></i><span id="selectedLevel">证据等级</span><i data-icon="down"></i>
+          <select id="level" aria-label="按证据等级筛选"><option value="">全部证据等级</option></select>
+        </label>
+        <div class="views" role="group" aria-label="浏览方式">
+          <button class="iconBtn" data-view="cards" title="卡片视图" aria-label="卡片视图"><i data-icon="grid"></i></button>
+          <button class="iconBtn" data-view="list" title="列表视图" aria-label="列表视图"><i data-icon="list"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="statusLine" id="matchLine" hidden><span role="status" id="match"></span><button data-reset>清空筛选</button></div>
+    <div class="items cards" id="results">{{cards}}</div>
+    <div id="pager"></div>
+  </section>
+</main>
+<main id="extra" class="wrap" hidden></main>

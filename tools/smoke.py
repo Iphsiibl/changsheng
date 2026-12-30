@@ -11,6 +11,8 @@ expected = {item['id']:item for f in (root/'data').glob('*.json')
 with sync_playwright() as pw:
     browser = pw.chromium.launch()
     p = browser.new_page(viewport={'width':1440, 'height':940})
+    # Check the deployed site without producing traffic in the real counter.
+    p.route('https://cdn.busuanzi.cc/api.php',lambda r:r.fulfill(json={'busuanzi_page_pv':231,'busuanzi_page_uv':172},headers={'Access-Control-Allow-Origin':'*'}))
     p.set_default_timeout(6500)
     errors=[]
     p.on("pageerror",lambda e: errors.append(str(e)))
@@ -31,13 +33,13 @@ with sync_playwright() as pw:
     seen=[]
     for page in range(1, (len(expected)+11)//12+1):
         if page>1: el('[aria-label="下一页"]').click()
-        seen += el('#results h2 a').evaluate_all('links=>links.map(a=>a.hash.slice(8))')
+        seen += el('#results h2 a').evaluate_all('links=>links.map(a=>a.dataset.method)')
     assert seen==[m['id'] for m in actual]
     el('[aria-label="第 1 页"]').click()
     # Exercise search, bookmarks, details, selection and persistence.
     el('#search').fill('nMn')
     el('#searchForm .go').click()
-    assert el('#results h2 a').first.get_attribute('href')=='#method/nmn'
+    assert el('#results h2 a').first.get_attribute('href')=='methods/nmn/'
     el('#results .pin').first.click()
     el('#results h2 a').first.click()
     expect(el('dialog')).to_be_visible()
@@ -66,22 +68,26 @@ with sync_playwright() as pw:
         assert not p.evaluate('document.documentElement.scrollWidth > innerWidth'),n
     p.set_viewport_size({'width':390,'height':844})
     el('#menu').click()
-    el('nav a[href="#sources"]').click()
+    el('nav a[href="sources/"]').click()
     refs=set(u for x in actual for _,u in x['refs'])
     expect(el('#refList li')).to_have_count(len(refs))
     assert refs==set(el('#refList .reference').evaluate_all('links=>links.map(a=>a.getAttribute("href"))'))
     el('.refSearch input').fill('雷帕霉素')
-    el('#refList a[href="#method/rapamycin"]').first.click()
+    el('#refList a[data-method="rapamycin"]').first.click()
     expect(el('#methodTitle')).to_contain_text('雷帕霉素')
-    el('#closeArticle').click()
-    expect(el('dialog')).to_be_hidden()
-    expect(el('.refSearch input')).to_have_value('雷帕霉素')
+    expect(el('.storyBody ol a')).to_have_count(len(expected['rapamycin']['refs']))
+    el('.storyBody [data-save]').click()
+    expect(el('#savedN')).to_have_text('1')
     el('#menu').click()
-    el('nav a[href="#guide"]').click()
+    el('nav a[href="../../guide/"]').click()
     expect(el('.explain')).to_have_count(4)
+    expect(el('#savedN')).to_have_text('1')
     el('#menu').click()
-    el('nav a[href="#about"]').click()
+    el('nav a[href="../about/"]').click()
     expect(el('#extra h1')).to_have_text('关于长生志')
+    el('.savedLink').click()
+    expect(el('#extra .card h2')).to_contain_text('雷帕霉素')
+    el('#extra .pin').click()
     p.goto(base+'#method/reprogramming')
     p.reload()
     expect(el('dialog')).to_be_visible()
