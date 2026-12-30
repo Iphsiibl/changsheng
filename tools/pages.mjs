@@ -49,7 +49,7 @@ function layout({path,title,description,content,type='WebPage',image='assets/mou
   const root='../'.repeat(path.split('/').length-1)
   const url=publicUrl(path)
   const heading=title+'｜'+brand
-  const picture=publicUrl(image)
+  const picture=publicUrl(home?'assets/preview.jpg':image)
   const graph=[{'@type':type,'@id':url+'#content',url,name:title,description,image:picture,
     inLanguage:'zh-CN',isPartOf:{'@type':'WebSite',name:brand,url:site},...schema}]
   if(home)graph.push({'@type':'WebSite',name:brand,url:site,inLanguage:'zh-CN'})
@@ -83,11 +83,11 @@ function layout({path,title,description,content,type='WebPage',image='assets/mou
   <link rel="icon" href="${root}assets/logo.svg" type="image/svg+xml">
   <link rel="sitemap" type="application/xml" href="${site}sitemap.xml">
   ${home?'<link rel="preload" href="assets/mountains.webp" as="image" fetchpriority="high">':''}
-  <link rel="stylesheet" href="${root}styles.css">
+  <link rel="stylesheet" href="${root}styles.css?v=2">
   <script type="application/ld+json">${structured}</script>
   <script defer src="${root}shared.js"></script>
-  <script defer src="${root}site.js"></script>
-  ${home?'<script defer src="assets/catalog.js"></script>\n  <script defer src="app.js"></script>':''}
+  <script defer src="${root}site.js?v=2"></script>
+  ${home?'<script defer src="assets/catalog.js"></script>\n  <script defer src="app.js?v=2"></script>':''}
   <script defer src="${root}stats.js"></script>
   <noscript><style>.filters,.pin,.savedLink,#menu,#searchForm,.hot,.detailActions,.refSearch,#toTop{display:none} @media(max-width:760px){.topbar{flex-wrap:wrap;height:auto;padding-block:10px}#nav{display:flex;position:static;padding:0;box-shadow:none;width:100%;justify-content:space-between;gap:3px}}</style></noscript>
 </head>
@@ -185,7 +185,10 @@ export function buildPages(articles){
   function write(page){
     const dir=page.path||'.'
     mkdirSync(dir,{recursive:true})
-    writeFileSync(dir+'/index.html',layout(page).replace(/^[ \t]+$/gm,''))
+    // Static links work immediately. Controls wait for their event handlers.
+    const html=layout(page).replace(/^[ \t]+$/gm,'')
+      .replace(/<(button|input|select)\b/g,'<$1 disabled data-await-js')
+    writeFileSync(dir+'/index.html',html)
     paths.push(page.path)
   }
   const featured=articles.slice(0,12)

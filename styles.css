@@ -8,6 +8,7 @@ a{text-decoration:none}
 button,select{cursor:pointer}
 button{padding:0;background:none;border:none;line-height:1.45}
 button:disabled{cursor:default}
+[data-await-js]{opacity:.55;cursor:wait}
 input{border:0;outline:0;background:transparent;min-width:0}
 input::-webkit-search-cancel-button{display:none}
 :is(button,a,select):focus-visible,.refSearch:focus-within,#searchForm:focus-within{outline:3px solid #26857688;outline-offset:3px}

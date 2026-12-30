@@ -89,5 +89,12 @@
   sync()
   window.addEventListener('pageshow',e=>{if(e.persisted)sync()})
   window.addEventListener('storage',e=>{if(e.key==='cs-saved')sync()})
-  window.site={ui,saved,toggleSaved,storeLocal,copy}
+  function enableControls(){
+    for (const el of document.querySelectorAll('[data-await-js]')){
+      el.disabled=false
+      el.removeAttribute('data-await-js')
+    }
+  }
+  window.site={ui,saved,toggleSaved,storeLocal,copy,enableControls}
+  if(!$('#landing'))enableControls()
 })()

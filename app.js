@@ -162,4 +162,5 @@ function navigate(){
 window.addEventListener('hashchange',navigate)
 window.addEventListener('pageshow',event=>{if(event.persisted)route==='saved'?renderSaved():render()})
 navigate()
+window.site.enableControls()
 })();

@@ -73,11 +73,21 @@ with sync_playwright() as pw:
     expect(el('#refList li')).to_have_count(len(refs))
     assert refs==set(el('#refList .reference').evaluate_all('links=>links.map(a=>a.getAttribute("href"))'))
     el('.refSearch input').fill('雷帕霉素')
+    # Static articles can arrive well before the deferred scripts do.
+    # Replay a slow script so the first save action cannot be lost.
+    if base.startswith('https:'):
+        import time
+        def delayed_site(route):
+            time.sleep(.45)
+            route.continue_()
+        p.route('**/site.js?v=2',delayed_site)
     el('#refList a[data-method="rapamycin"]').first.click()
     expect(el('#methodTitle')).to_contain_text('雷帕霉素')
     expect(el('.storyBody ol a')).to_have_count(len(expected['rapamycin']['refs']))
     el('.storyBody [data-save]').click()
     expect(el('#savedN')).to_have_text('1')
+    if base.startswith('https:'):
+        p.unroute('**/site.js?v=2', delayed_site)
     el('#menu').click()
     el('nav a[href="../../guide/"]').click()
     expect(el('.explain')).to_have_count(4)

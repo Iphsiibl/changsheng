@@ -1,0 +1,27 @@
+name: 条目纠错或补充研究
+description: 提供新的研究、指出引用错误或建议收录一个长寿话题
+title: "[资料] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮助核对长生志。讨论区面向公众，请勿提供姓名、病历、检查单或联系方式。
+  - type: input
+    id: topic
+    attributes:
+      label: 对应条目链接或新话题
+      placeholder: 例如 https://iphsiibl.github.io/changsheng/methods/nmn/
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 你发现了什么？
+      description: 请说明要更正的原文或新研究的主要发现。可注明研究对象、随访时间、健康结果与局限。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 可供查证的资料
+      description: 欢迎附上指南、卫生机构网页、论文链接、DOI 或 PMID。报告失效链接时可以直接贴原网址。
